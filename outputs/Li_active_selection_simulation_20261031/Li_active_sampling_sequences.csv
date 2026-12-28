@@ -1,0 +1,81 @@
+﻿adc,strategy,selection_order,dose_nM,target_positive_pct,new_p0_baseline_condition,rationale
+OBI-992,fixed_grid,1,0.5,20.0,1,common 2x3 anchor; fixed nested grid
+OBI-992,fixed_grid,2,0.5,50.0,0,common 2x3 anchor; fixed nested grid
+OBI-992,fixed_grid,3,0.5,80.0,0,common 2x3 anchor; fixed nested grid
+OBI-992,fixed_grid,4,5.0,20.0,1,common 2x3 anchor; fixed nested grid
+OBI-992,fixed_grid,5,5.0,50.0,0,common 2x3 anchor; fixed nested grid
+OBI-992,fixed_grid,6,5.0,80.0,0,common 2x3 anchor; fixed nested grid
+OBI-992,fixed_grid,7,2.0,20.0,1,pre-specified balanced grid expansion
+OBI-992,fixed_grid,8,2.0,50.0,0,pre-specified balanced grid expansion
+OBI-992,fixed_grid,9,2.0,80.0,0,pre-specified balanced grid expansion
+OBI-992,fixed_grid,10,1.0,20.0,1,pre-specified balanced grid expansion
+OBI-992,fixed_grid,11,1.0,50.0,0,pre-specified balanced grid expansion
+OBI-992,fixed_grid,12,1.0,80.0,0,pre-specified balanced grid expansion
+OBI-992,fixed_grid,13,0.5,33.3,0,pre-specified balanced grid expansion
+OBI-992,fixed_grid,14,5.0,33.3,0,pre-specified balanced grid expansion
+OBI-992,fixed_grid,15,2.0,33.3,0,pre-specified balanced grid expansion
+OBI-992,fixed_grid,16,1.0,33.3,0,pre-specified balanced grid expansion
+OBI-992,fixed_grid,17,0.5,66.7,0,pre-specified balanced grid expansion
+OBI-992,fixed_grid,18,5.0,66.7,0,pre-specified balanced grid expansion
+OBI-992,fixed_grid,19,2.0,66.7,0,pre-specified balanced grid expansion
+OBI-992,fixed_grid,20,1.0,66.7,0,pre-specified balanced grid expansion
+OBI-992,active_I_opt,1,0.5,20.0,1,common 2x3 anchor
+OBI-992,active_I_opt,2,0.5,50.0,0,common 2x3 anchor
+OBI-992,active_I_opt,3,0.5,80.0,0,common 2x3 anchor
+OBI-992,active_I_opt,4,5.0,20.0,1,common 2x3 anchor
+OBI-992,active_I_opt,5,5.0,50.0,0,common 2x3 anchor
+OBI-992,active_I_opt,6,5.0,80.0,0,common 2x3 anchor
+OBI-992,active_I_opt,7,0.5,33.3,0,maximum expected integrated prediction-variance reduction
+OBI-992,active_I_opt,8,0.5,66.7,0,maximum expected integrated prediction-variance reduction
+OBI-992,active_I_opt,9,5.0,33.3,0,maximum expected integrated prediction-variance reduction
+OBI-992,active_I_opt,10,5.0,66.7,0,maximum expected integrated prediction-variance reduction
+OBI-992,active_I_opt,11,1.0,80.0,1,maximum expected integrated prediction-variance reduction
+OBI-992,active_I_opt,12,1.0,33.3,0,maximum expected integrated prediction-variance reduction
+OBI-992,active_I_opt,13,1.0,50.0,0,maximum expected integrated prediction-variance reduction
+OBI-992,active_I_opt,14,2.0,80.0,1,maximum expected integrated prediction-variance reduction
+OBI-992,active_I_opt,15,2.0,33.3,0,maximum expected integrated prediction-variance reduction
+OBI-992,active_I_opt,16,2.0,50.0,0,maximum expected integrated prediction-variance reduction
+OBI-992,active_I_opt,17,1.0,66.7,0,maximum expected integrated prediction-variance reduction
+OBI-992,active_I_opt,18,1.0,20.0,0,maximum expected integrated prediction-variance reduction
+OBI-992,active_I_opt,19,2.0,20.0,0,maximum expected integrated prediction-variance reduction
+OBI-992,active_I_opt,20,2.0,66.7,0,maximum expected integrated prediction-variance reduction
+Dato-DXd,fixed_grid,1,0.5,20.0,1,common 2x3 anchor; fixed nested grid
+Dato-DXd,fixed_grid,2,0.5,50.0,0,common 2x3 anchor; fixed nested grid
+Dato-DXd,fixed_grid,3,0.5,80.0,0,common 2x3 anchor; fixed nested grid
+Dato-DXd,fixed_grid,4,5.0,20.0,1,common 2x3 anchor; fixed nested grid
+Dato-DXd,fixed_grid,5,5.0,50.0,0,common 2x3 anchor; fixed nested grid
+Dato-DXd,fixed_grid,6,5.0,80.0,0,common 2x3 anchor; fixed nested grid
+Dato-DXd,fixed_grid,7,2.0,20.0,1,pre-specified balanced grid expansion
+Dato-DXd,fixed_grid,8,2.0,50.0,0,pre-specified balanced grid expansion
+Dato-DXd,fixed_grid,9,2.0,80.0,0,pre-specified balanced grid expansion
+Dato-DXd,fixed_grid,10,1.0,20.0,1,pre-specified balanced grid expansion
+Dato-DXd,fixed_grid,11,1.0,50.0,0,pre-specified balanced grid expansion
+Dato-DXd,fixed_grid,12,1.0,80.0,0,pre-specified balanced grid expansion
+Dato-DXd,fixed_grid,13,0.5,33.3,0,pre-specified balanced grid expansion
+Dato-DXd,fixed_grid,14,5.0,33.3,0,pre-specified balanced grid expansion
+Dato-DXd,fixed_grid,15,2.0,33.3,0,pre-specified balanced grid expansion
+Dato-DXd,fixed_grid,16,1.0,33.3,0,pre-specified balanced grid expansion
+Dato-DXd,fixed_grid,17,0.5,66.7,0,pre-specified balanced grid expansion
+Dato-DXd,fixed_grid,18,5.0,66.7,0,pre-specified balanced grid expansion
+Dato-DXd,fixed_grid,19,2.0,66.7,0,pre-specified balanced grid expansion
+Dato-DXd,fixed_grid,20,1.0,66.7,0,pre-specified balanced grid expansion
+Dato-DXd,active_I_opt,1,0.5,20.0,1,common 2x3 anchor
+Dato-DXd,active_I_opt,2,0.5,50.0,0,common 2x3 anchor
+Dato-DXd,active_I_opt,3,0.5,80.0,0,common 2x3 anchor
+Dato-DXd,active_I_opt,4,5.0,20.0,1,common 2x3 anchor
+Dato-DXd,active_I_opt,5,5.0,50.0,0,common 2x3 anchor
+Dato-DXd,active_I_opt,6,5.0,80.0,0,common 2x3 anchor
+Dato-DXd,active_I_opt,7,2.0,80.0,1,maximum expected integrated prediction-variance reduction
+Dato-DXd,active_I_opt,8,2.0,33.3,0,maximum expected integrated prediction-variance reduction
+Dato-DXd,active_I_opt,9,5.0,33.3,0,maximum expected integrated prediction-variance reduction
+Dato-DXd,active_I_opt,10,0.5,66.7,0,maximum expected integrated prediction-variance reduction
+Dato-DXd,active_I_opt,11,5.0,66.7,0,maximum expected integrated prediction-variance reduction
+Dato-DXd,active_I_opt,12,0.5,33.3,0,maximum expected integrated prediction-variance reduction
+Dato-DXd,active_I_opt,13,1.0,33.3,1,maximum expected integrated prediction-variance reduction
+Dato-DXd,active_I_opt,14,2.0,66.7,0,maximum expected integrated prediction-variance reduction
+Dato-DXd,active_I_opt,15,1.0,80.0,0,maximum expected integrated prediction-variance reduction
+Dato-DXd,active_I_opt,16,2.0,50.0,0,maximum expected integrated prediction-variance reduction
+Dato-DXd,active_I_opt,17,1.0,20.0,0,maximum expected integrated prediction-variance reduction
+Dato-DXd,active_I_opt,18,1.0,50.0,0,maximum expected integrated prediction-variance reduction
+Dato-DXd,active_I_opt,19,2.0,20.0,0,maximum expected integrated prediction-variance reduction
+Dato-DXd,active_I_opt,20,1.0,66.7,0,maximum expected integrated prediction-variance reduction

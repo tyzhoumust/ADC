@@ -1,0 +1,5 @@
+﻿adc,model,held_out_predictions_n,mae_pp,rmse_pp,validation_scope
+OBI-992,dose only,20,27.71,33.18,leave one nonzero p+ level out within each known dose; same paper/cell system
+OBI-992,dose + p+ linear,20,10.94,13.08,leave one nonzero p+ level out within each known dose; same paper/cell system
+Dato-DXd,dose only,20,26.19,31.42,leave one nonzero p+ level out within each known dose; same paper/cell system
+Dato-DXd,dose + p+ linear,20,9.71,11.82,leave one nonzero p+ level out within each known dose; same paper/cell system

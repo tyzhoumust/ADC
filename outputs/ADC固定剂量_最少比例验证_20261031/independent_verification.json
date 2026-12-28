@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "prediction_rows_checked_not_samples": 1648,
+  "max_prediction_discrepancy_pp": 1.4317436125566019e-12,
+  "numpy_version": "2.3.5",
+  "checks": [
+    "independent numpy.interp/lstsq agreement",
+    "source ADC differs from target ADC",
+    "evaluation ratios absent from fit inputs",
+    "same sentinel tasks and weights",
+    "reported metrics recalculated from exported errors",
+    "analysis script hash"
+  ]
+}

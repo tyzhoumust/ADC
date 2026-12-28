@@ -1,0 +1,65 @@
+[
+  {
+    "file": "079_ccr-24-0426_supplementary_methods_s1_suppms1.docx",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11292202/bin/ccr-24-0426_supplementary_methods_s1_suppms1.docx",
+    "error": "not Office ZIP"
+  },
+  {
+    "file": "079_ccr-24-0426_supplementary_figure_s1_suppfs1.pdf",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11292202/bin/ccr-24-0426_supplementary_figure_s1_suppfs1.pdf",
+    "error": "not PDF"
+  },
+  {
+    "file": "079_ccr-24-0426_supplementary_figure_s2_suppfs2.pdf",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11292202/bin/ccr-24-0426_supplementary_figure_s2_suppfs2.pdf",
+    "error": "not PDF"
+  },
+  {
+    "file": "079_ccr-24-0426_supplementary_figure_s3_suppfs3.pdf",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11292202/bin/ccr-24-0426_supplementary_figure_s3_suppfs3.pdf",
+    "error": "not PDF"
+  },
+  {
+    "file": "079_ccr-24-0426_supplementary_table_s1_suppts1.xlsx",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11292202/bin/ccr-24-0426_supplementary_table_s1_suppts1.xlsx",
+    "error": "not Office ZIP"
+  },
+  {
+    "file": "079_ccr-24-0426_supplementary_table_s2_suppts2.xlsx",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11292202/bin/ccr-24-0426_supplementary_table_s2_suppts2.xlsx",
+    "error": "not Office ZIP"
+  },
+  {
+    "file": "079_ccr-24-0426_supplementary_table_s3_suppts3.xlsx",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11292202/bin/ccr-24-0426_supplementary_table_s3_suppts3.xlsx",
+    "error": "not Office ZIP"
+  },
+  {
+    "file": "079_ccr-24-0426_supplementary_table_s4_suppts4.xlsx",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11292202/bin/ccr-24-0426_supplementary_table_s4_suppts4.xlsx",
+    "error": "not Office ZIP"
+  },
+  {
+    "file": "079_ccr-24-0426_supplementary_table_s5_suppts5.xlsx",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11292202/bin/ccr-24-0426_supplementary_table_s5_suppts5.xlsx",
+    "error": "not Office ZIP"
+  },
+  {
+    "file": "028_title_search.json",
+    "url": "https://api.figshare.com/v2/articles/search",
+    "bytes": 1410,
+    "sha256": "7df15c88fab801bae1efe85d651330d16c82dfdd969974442b8df61b1bd45195"
+  },
+  {
+    "file": "035_title_search.json",
+    "url": "https://api.figshare.com/v2/articles/search",
+    "bytes": 24819,
+    "sha256": "03af5acd05df7bd1181b921f4e2262f91fb2fdeea83177236cd68d6209187808"
+  },
+  {
+    "file": "044_title_search.json",
+    "url": "https://api.figshare.com/v2/articles/search",
+    "bytes": 2872,
+    "sha256": "0e60ec56fab7e1191827b62b80bc437d96075d5fae70b4dbe98c2bad42f7a571"
+  }
+]

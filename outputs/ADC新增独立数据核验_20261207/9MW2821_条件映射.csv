@@ -1,0 +1,9 @@
+ADC,dose_ug_ml,time_days,negative_seed,positive_seed,initial_positive_fraction,endpoint,mean,SD,status
+9MW2821,1,5,30000,0,0,negative_live_cell_count,,,not_digitized
+9MW2821,1,5,30000,3000,0.0909090909,negative_live_cell_count,,,not_digitized
+9MW2821,1,5,30000,30000,0.5,negative_live_cell_count,,,not_digitized
+9MW2821,1,5,30000,60000,0.6666666667,negative_live_cell_count,,,not_digitized
+EV,1,5,30000,0,0,negative_live_cell_count,,,not_digitized
+EV,1,5,30000,3000,0.0909090909,negative_live_cell_count,,,not_digitized
+EV,1,5,30000,30000,0.5,negative_live_cell_count,,,not_digitized
+EV,1,5,30000,60000,0.6666666667,negative_live_cell_count,,,not_digitized

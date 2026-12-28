@@ -1,0 +1,722 @@
+[
+  {
+    "adc": "OBI-992",
+    "dose": 0.5,
+    "budget": 2,
+    "model": "linear",
+    "p_pct": 20.0,
+    "reference_delta": -6.700000000000003,
+    "prediction": -1.801801801801802
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 0.5,
+    "budget": 2,
+    "model": "linear",
+    "p_pct": 50.0,
+    "reference_delta": 19.5,
+    "prediction": 19.993790149892938
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 0.5,
+    "budget": 2,
+    "model": "linear",
+    "p_pct": 66.7,
+    "reference_delta": 42.0,
+    "prediction": 42.987580299785876
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 0.5,
+    "budget": 2,
+    "model": "noise_aware_GP",
+    "p_pct": 20.0,
+    "reference_delta": -6.700000000000003,
+    "prediction": -7.304181293193605
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 0.5,
+    "budget": 2,
+    "model": "noise_aware_GP",
+    "p_pct": 50.0,
+    "reference_delta": 19.5,
+    "prediction": 16.98751553814654
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 0.5,
+    "budget": 2,
+    "model": "noise_aware_GP",
+    "p_pct": 66.7,
+    "reference_delta": 42.0,
+    "prediction": 43.50244413397917
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 0.5,
+    "budget": 3,
+    "model": "linear",
+    "p_pct": 20.0,
+    "reference_delta": -6.700000000000003,
+    "prediction": -1.801801801801802
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 0.5,
+    "budget": 3,
+    "model": "linear",
+    "p_pct": 66.7,
+    "reference_delta": 42.0,
+    "prediction": 42.76866666666667
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 0.5,
+    "budget": 3,
+    "model": "noise_aware_GP",
+    "p_pct": 20.0,
+    "reference_delta": -6.700000000000003,
+    "prediction": -7.491696860710851
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 0.5,
+    "budget": 3,
+    "model": "noise_aware_GP",
+    "p_pct": 66.7,
+    "reference_delta": 42.0,
+    "prediction": 45.693257874892794
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 1,
+    "budget": 2,
+    "model": "linear",
+    "p_pct": 20.0,
+    "reference_delta": -7.200000000000003,
+    "prediction": -1.3213213213213233
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 1,
+    "budget": 2,
+    "model": "linear",
+    "p_pct": 50.0,
+    "reference_delta": 18.0,
+    "prediction": 18.970021413276232
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 1,
+    "budget": 2,
+    "model": "linear",
+    "p_pct": 66.7,
+    "reference_delta": 34.2,
+    "prediction": 40.14004282655247
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 1,
+    "budget": 2,
+    "model": "noise_aware_GP",
+    "p_pct": 20.0,
+    "reference_delta": -7.200000000000003,
+    "prediction": -6.600172723990463
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 1,
+    "budget": 2,
+    "model": "noise_aware_GP",
+    "p_pct": 50.0,
+    "reference_delta": 18.0,
+    "prediction": 15.873601001551627
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 1,
+    "budget": 2,
+    "model": "noise_aware_GP",
+    "p_pct": 66.7,
+    "reference_delta": 34.2,
+    "prediction": 40.264378617944736
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 1,
+    "budget": 3,
+    "model": "linear",
+    "p_pct": 20.0,
+    "reference_delta": -7.200000000000003,
+    "prediction": -1.3213213213213233
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 1,
+    "budget": 3,
+    "model": "linear",
+    "p_pct": 66.7,
+    "reference_delta": 34.2,
+    "prediction": 39.71
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 1,
+    "budget": 3,
+    "model": "noise_aware_GP",
+    "p_pct": 20.0,
+    "reference_delta": -7.200000000000003,
+    "prediction": -6.543355518335057
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 1,
+    "budget": 3,
+    "model": "noise_aware_GP",
+    "p_pct": 66.7,
+    "reference_delta": 34.2,
+    "prediction": 41.63679833684816
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 2,
+    "budget": 2,
+    "model": "linear",
+    "p_pct": 20.0,
+    "reference_delta": 16.700000000000003,
+    "prediction": 14.65465465465466
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 2,
+    "budget": 2,
+    "model": "linear",
+    "p_pct": 50.0,
+    "reference_delta": 43.7,
+    "prediction": 50.07580299785868
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 2,
+    "budget": 2,
+    "model": "linear",
+    "p_pct": 66.7,
+    "reference_delta": 61.2,
+    "prediction": 75.75160599571736
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 2,
+    "budget": 2,
+    "model": "noise_aware_GP",
+    "p_pct": 20.0,
+    "reference_delta": 16.700000000000003,
+    "prediction": 7.06950245612644
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 2,
+    "budget": 2,
+    "model": "noise_aware_GP",
+    "p_pct": 50.0,
+    "reference_delta": 43.7,
+    "prediction": 49.64182757042309
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 2,
+    "budget": 2,
+    "model": "noise_aware_GP",
+    "p_pct": 66.7,
+    "reference_delta": 61.2,
+    "prediction": 78.45411749343103
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 2,
+    "budget": 3,
+    "model": "linear",
+    "p_pct": 20.0,
+    "reference_delta": 16.700000000000003,
+    "prediction": 14.65465465465466
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 2,
+    "budget": 3,
+    "model": "linear",
+    "p_pct": 66.7,
+    "reference_delta": 61.2,
+    "prediction": 72.92500000000001
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 2,
+    "budget": 3,
+    "model": "noise_aware_GP",
+    "p_pct": 20.0,
+    "reference_delta": 16.700000000000003,
+    "prediction": 7.501513731424339
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 2,
+    "budget": 3,
+    "model": "noise_aware_GP",
+    "p_pct": 66.7,
+    "reference_delta": 61.2,
+    "prediction": 67.40017817589188
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 5,
+    "budget": 2,
+    "model": "linear",
+    "p_pct": 20.0,
+    "reference_delta": 12.799999999999997,
+    "prediction": 8.88888888888889
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 5,
+    "budget": 2,
+    "model": "linear",
+    "p_pct": 50.0,
+    "reference_delta": 33.8,
+    "prediction": 38.902355460385444
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 5,
+    "budget": 2,
+    "model": "linear",
+    "p_pct": 66.7,
+    "reference_delta": 52.0,
+    "prediction": 63.00471092077088
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 5,
+    "budget": 2,
+    "model": "noise_aware_GP",
+    "p_pct": 20.0,
+    "reference_delta": 12.799999999999997,
+    "prediction": 3.7176654573380263
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 5,
+    "budget": 2,
+    "model": "noise_aware_GP",
+    "p_pct": 50.0,
+    "reference_delta": 33.8,
+    "prediction": 40.47967574993141
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 5,
+    "budget": 2,
+    "model": "noise_aware_GP",
+    "p_pct": 66.7,
+    "reference_delta": 52.0,
+    "prediction": 67.48064830108358
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 5,
+    "budget": 3,
+    "model": "linear",
+    "p_pct": 20.0,
+    "reference_delta": 12.799999999999997,
+    "prediction": 8.88888888888889
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 5,
+    "budget": 3,
+    "model": "linear",
+    "p_pct": 66.7,
+    "reference_delta": 52.0,
+    "prediction": 60.74266666666667
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 5,
+    "budget": 3,
+    "model": "noise_aware_GP",
+    "p_pct": 20.0,
+    "reference_delta": 12.799999999999997,
+    "prediction": 3.8122558986765194
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 5,
+    "budget": 3,
+    "model": "noise_aware_GP",
+    "p_pct": 66.7,
+    "reference_delta": 52.0,
+    "prediction": 63.73332605668984
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 0.5,
+    "budget": 2,
+    "model": "linear",
+    "p_pct": 20.0,
+    "reference_delta": -6.400000000000006,
+    "prediction": -2.2222222222222245
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 0.5,
+    "budget": 2,
+    "model": "linear",
+    "p_pct": 50.0,
+    "reference_delta": 16.799999999999997,
+    "prediction": 20.509635974304068
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 0.5,
+    "budget": 2,
+    "model": "linear",
+    "p_pct": 66.7,
+    "reference_delta": 46.599999999999994,
+    "prediction": 44.71927194860814
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 0.5,
+    "budget": 2,
+    "model": "noise_aware_GP",
+    "p_pct": 20.0,
+    "reference_delta": -6.400000000000006,
+    "prediction": -7.642581100848233
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 0.5,
+    "budget": 2,
+    "model": "noise_aware_GP",
+    "p_pct": 50.0,
+    "reference_delta": 16.799999999999997,
+    "prediction": 18.051125497991237
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 0.5,
+    "budget": 2,
+    "model": "noise_aware_GP",
+    "p_pct": 66.7,
+    "reference_delta": 46.599999999999994,
+    "prediction": 46.02248036169447
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 0.5,
+    "budget": 3,
+    "model": "linear",
+    "p_pct": 20.0,
+    "reference_delta": -6.400000000000006,
+    "prediction": -2.2222222222222245
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 0.5,
+    "budget": 3,
+    "model": "linear",
+    "p_pct": 66.7,
+    "reference_delta": 46.599999999999994,
+    "prediction": 43.07466666666667
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 0.5,
+    "budget": 3,
+    "model": "noise_aware_GP",
+    "p_pct": 20.0,
+    "reference_delta": -6.400000000000006,
+    "prediction": -7.53620841924581
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 0.5,
+    "budget": 3,
+    "model": "noise_aware_GP",
+    "p_pct": 66.7,
+    "reference_delta": 46.599999999999994,
+    "prediction": 44.926976309830096
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 1,
+    "budget": 2,
+    "model": "linear",
+    "p_pct": 20.0,
+    "reference_delta": 0.7999999999999972,
+    "prediction": 1.6816816816816804
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 1,
+    "budget": 2,
+    "model": "linear",
+    "p_pct": 50.0,
+    "reference_delta": 25.599999999999994,
+    "prediction": 28.261241970021416
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 1,
+    "budget": 2,
+    "model": "linear",
+    "p_pct": 66.7,
+    "reference_delta": 49.0,
+    "prediction": 53.722483940042835
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 1,
+    "budget": 2,
+    "model": "noise_aware_GP",
+    "p_pct": 20.0,
+    "reference_delta": 0.7999999999999972,
+    "prediction": -4.508975218444242
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 1,
+    "budget": 2,
+    "model": "noise_aware_GP",
+    "p_pct": 50.0,
+    "reference_delta": 25.599999999999994,
+    "prediction": 25.96475252807666
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 1,
+    "budget": 2,
+    "model": "noise_aware_GP",
+    "p_pct": 66.7,
+    "reference_delta": 49.0,
+    "prediction": 55.0920271150747
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 1,
+    "budget": 3,
+    "model": "linear",
+    "p_pct": 20.0,
+    "reference_delta": 0.7999999999999972,
+    "prediction": 1.6816816816816804
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 1,
+    "budget": 3,
+    "model": "linear",
+    "p_pct": 66.7,
+    "reference_delta": 49.0,
+    "prediction": 52.54266666666667
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 1,
+    "budget": 3,
+    "model": "noise_aware_GP",
+    "p_pct": 20.0,
+    "reference_delta": 0.7999999999999972,
+    "prediction": -4.362649668078872
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 1,
+    "budget": 3,
+    "model": "noise_aware_GP",
+    "p_pct": 66.7,
+    "reference_delta": 49.0,
+    "prediction": 54.59065981401313
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 2,
+    "budget": 2,
+    "model": "linear",
+    "p_pct": 20.0,
+    "reference_delta": 17.799999999999997,
+    "prediction": 13.693693693693694
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 2,
+    "budget": 2,
+    "model": "linear",
+    "p_pct": 50.0,
+    "reference_delta": 31.799999999999997,
+    "prediction": 43.46937901498929
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 2,
+    "budget": 2,
+    "model": "linear",
+    "p_pct": 66.7,
+    "reference_delta": 56.3,
+    "prediction": 64.13875802997859
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 2,
+    "budget": 2,
+    "model": "noise_aware_GP",
+    "p_pct": 20.0,
+    "reference_delta": 17.799999999999997,
+    "prediction": 8.794814132972533
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 2,
+    "budget": 2,
+    "model": "noise_aware_GP",
+    "p_pct": 50.0,
+    "reference_delta": 31.799999999999997,
+    "prediction": 46.28460648723389
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 2,
+    "budget": 2,
+    "model": "noise_aware_GP",
+    "p_pct": 66.7,
+    "reference_delta": 56.3,
+    "prediction": 69.37409293398743
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 2,
+    "budget": 3,
+    "model": "linear",
+    "p_pct": 20.0,
+    "reference_delta": 17.799999999999997,
+    "prediction": 13.693693693693694
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 2,
+    "budget": 3,
+    "model": "linear",
+    "p_pct": 66.7,
+    "reference_delta": 56.3,
+    "prediction": 58.965333333333334
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 2,
+    "budget": 3,
+    "model": "noise_aware_GP",
+    "p_pct": 20.0,
+    "reference_delta": 17.799999999999997,
+    "prediction": 13.061756282861358
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 2,
+    "budget": 3,
+    "model": "noise_aware_GP",
+    "p_pct": 66.7,
+    "reference_delta": 56.3,
+    "prediction": 58.50916054689381
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 5,
+    "budget": 2,
+    "model": "linear",
+    "p_pct": 20.0,
+    "reference_delta": 23.799999999999997,
+    "prediction": 21.74174174174175
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 5,
+    "budget": 2,
+    "model": "linear",
+    "p_pct": 50.0,
+    "reference_delta": 42.8,
+    "prediction": 52.220556745182016
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 5,
+    "budget": 2,
+    "model": "linear",
+    "p_pct": 66.7,
+    "reference_delta": 73.8,
+    "prediction": 68.24111349036403
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 5,
+    "budget": 2,
+    "model": "noise_aware_GP",
+    "p_pct": 20.0,
+    "reference_delta": 23.799999999999997,
+    "prediction": 18.167681727012926
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 5,
+    "budget": 2,
+    "model": "noise_aware_GP",
+    "p_pct": 50.0,
+    "reference_delta": 42.8,
+    "prediction": 58.19510260824178
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 5,
+    "budget": 2,
+    "model": "noise_aware_GP",
+    "p_pct": 66.7,
+    "reference_delta": 73.8,
+    "prediction": 75.04796456297942
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 5,
+    "budget": 3,
+    "model": "linear",
+    "p_pct": 20.0,
+    "reference_delta": 23.799999999999997,
+    "prediction": 21.74174174174175
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 5,
+    "budget": 3,
+    "model": "linear",
+    "p_pct": 66.7,
+    "reference_delta": 73.8,
+    "prediction": 64.06466666666667
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 5,
+    "budget": 3,
+    "model": "noise_aware_GP",
+    "p_pct": 20.0,
+    "reference_delta": 23.799999999999997,
+    "prediction": 19.92249898843352
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 5,
+    "budget": 3,
+    "model": "noise_aware_GP",
+    "p_pct": 66.7,
+    "reference_delta": 73.8,
+    "prediction": 61.87116305491336
+  }
+]

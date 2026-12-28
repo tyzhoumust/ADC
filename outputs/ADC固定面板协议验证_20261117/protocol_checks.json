@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "curve_strategy_rows": 68,
+  "same_panel_across_doses": true,
+  "full_grid_identity": true,
+  "prior_run_regression": true,
+  "new_independent_validation": false
+}

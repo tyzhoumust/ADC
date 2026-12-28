@@ -1,0 +1,11 @@
+{
+  "draws": 20,
+  "seed": 20261214,
+  "scenario": "independent SEM Gaussian + Uniform[-2,2] digitization; same noisy observations for both strategies; shared measured p0 within dose",
+  "strategies": [
+    "previous",
+    "disagreement"
+  ],
+  "stop": "sqrt(mean nested LOO squared error + 2*SD(loss)/sqrt(n)) <=10pp twice; min6 mixed; cap18; fold dependence means this is a heuristic margin NOT a confidence bound",
+  "scope": "single prespecified conservative candidate; same seeds, acquired-only score; mean-proxy target; 20 draws diagnostic only; nominal historical baseline files are unchanged historical comparisons, not conservative nominal reruns"
+}

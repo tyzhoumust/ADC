@@ -1,0 +1,11 @@
+{
+  "draws": 20,
+  "seed": 20261214,
+  "scenario": "independent SEM Gaussian + Uniform[-2,2] digitization; same noisy observations for both strategies; shared measured p0 within dose",
+  "strategies": [
+    "previous",
+    "disagreement"
+  ],
+  "stop": "nested training LOO RMSE <=10pp at two consecutive budgets, at least 6 mixed conditions; otherwise cap18",
+  "scope": "small computational diagnostic, not stable Monte Carlo estimate; all prior nominal schedules retained in baseline; no threshold changes"
+}

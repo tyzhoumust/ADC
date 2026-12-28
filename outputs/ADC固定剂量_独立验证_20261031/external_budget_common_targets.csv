@@ -1,0 +1,10 @@
+﻿study,panel,adc,design,held_p_pct,two_selected_p_pct,three_selected_p_pct,two_abs_error_pp,three_abs_error_pp,comparison_status
+Khera2022,A,T-MMAE,fixed_total_10000,75.0,25.0;90.0,25.0;50.0;90.0,27.351538461538468,7.716250000000002,posthoc_geometric_three_point_diagnostic; same held target
+Khera2022,B,T-May,fixed_total_10000,75.0,25.0;90.0,25.0;50.0;90.0,157.1769230769231,129.4125,posthoc_geometric_three_point_diagnostic; same held target
+Khera2022,C,T-DM1,fixed_total_10000,75.0,25.0;90.0,25.0;50.0;90.0,89.25307692307693,85.49875,posthoc_geometric_three_point_diagnostic; same held target
+Khera2022,D,T-CaliD,fixed_total_10000,75.0,25.0;90.0,25.0;50.0;90.0,0.0,0.0,posthoc_geometric_three_point_diagnostic; same held target
+Khera2022,E,T-PBD,fixed_total_10000,75.0,25.0;90.0,25.0;50.0;90.0,0.0,0.0,posthoc_geometric_three_point_diagnostic; same held target
+Khera2022,F,T-CaliG,fixed_total_10000,75.0,25.0;90.0,25.0;50.0;90.0,3.766923076923078,4.0,posthoc_geometric_three_point_diagnostic; same held target
+Khera2022,G,T-Exatecan,fixed_negative_5000,50.0,16.666666666666668;60.0,16.666666666666668;33.333333333333336;60.0,6.295384615384606,2.9549999999999983,posthoc_geometric_three_point_diagnostic; same held target
+Khera2022,H,T-DXd,fixed_negative_5000,50.0,16.666666666666668;60.0,16.666666666666668;33.333333333333336;60.0,24.337692307692308,13.060000000000002,posthoc_geometric_three_point_diagnostic; same held target
+Khera2022,I,T-SN38,fixed_negative_5000,50.0,16.666666666666668;60.0,16.666666666666668;33.333333333333336;60.0,12.983076923076922,7.155000000000001,posthoc_geometric_three_point_diagnostic; same held target

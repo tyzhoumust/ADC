@@ -1,0 +1,5 @@
+﻿adc,model,comparisons,MAE_wins,future_wins,mean_future_change
+OBI-992,ridge_LOO,110,90,99,-0.5117621706316794
+OBI-992,weighted_ridge_LOO,110,100,102,-0.46424881438182836
+Dato-DXd,ridge_LOO,110,110,103,-1.077633507663497
+Dato-DXd,weighted_ridge_LOO,110,110,110,-1.1402584185607596

@@ -1,0 +1,23 @@
+﻿group,budget,selected,eligible_tasks,source_selected_tasks,oracle_tied_tasks,oracle_tie_fraction,caution
+Khera_fixed_negative_5000,2,16.666666666666668;60.0,6,1,1,0.16666666666666666,conditional_on_held_target_and_eligibility; not_universal_panel_rank
+Khera_fixed_negative_5000,2,33.333333333333336;60.0,6,5,4,0.6666666666666666,conditional_on_held_target_and_eligibility; not_universal_panel_rank
+Khera_fixed_negative_5000,2,50.0;60.0,6,3,4,0.6666666666666666,conditional_on_held_target_and_eligibility; not_universal_panel_rank
+Khera_fixed_negative_5000,3,16.666666666666668;33.333333333333336;60.0,3,3,3,1.0,conditional_on_held_target_and_eligibility; not_universal_panel_rank
+Khera_fixed_negative_5000,3,16.666666666666668;50.0;60.0,3,3,3,1.0,conditional_on_held_target_and_eligibility; not_universal_panel_rank
+Khera_fixed_negative_5000,3,33.333333333333336;50.0;60.0,3,3,3,1.0,conditional_on_held_target_and_eligibility; not_universal_panel_rank
+Khera_fixed_total_10000,2,25.0;90.0,12,3,7,0.5833333333333334,conditional_on_held_target_and_eligibility; not_universal_panel_rank
+Khera_fixed_total_10000,2,50.0;90.0,12,12,10,0.8333333333333334,conditional_on_held_target_and_eligibility; not_universal_panel_rank
+Khera_fixed_total_10000,2,75.0;90.0,12,3,3,0.25,conditional_on_held_target_and_eligibility; not_universal_panel_rank
+Khera_fixed_total_10000,3,25.0;50.0;90.0,6,6,6,1.0,conditional_on_held_target_and_eligibility; not_universal_panel_rank
+Khera_fixed_total_10000,3,25.0;75.0;90.0,6,6,6,1.0,conditional_on_held_target_and_eligibility; not_universal_panel_rank
+Khera_fixed_total_10000,3,50.0;75.0;90.0,6,6,6,1.0,conditional_on_held_target_and_eligibility; not_universal_panel_rank
+Li,2,20.0;80.0,24,4,7,0.2916666666666667,conditional_on_held_target_and_eligibility; not_universal_panel_rank
+Li,2,33.3;80.0,24,16,10,0.4166666666666667,conditional_on_held_target_and_eligibility; not_universal_panel_rank
+Li,2,50.0;80.0,24,12,11,0.4583333333333333,conditional_on_held_target_and_eligibility; not_universal_panel_rank
+Li,2,66.7;80.0,24,0,4,0.16666666666666666,conditional_on_held_target_and_eligibility; not_universal_panel_rank
+Li,3,20.0;33.3;80.0,16,0,5,0.3125,conditional_on_held_target_and_eligibility; not_universal_panel_rank
+Li,3,20.0;50.0;80.0,16,16,13,0.8125,conditional_on_held_target_and_eligibility; not_universal_panel_rank
+Li,3,20.0;66.7;80.0,16,0,1,0.0625,conditional_on_held_target_and_eligibility; not_universal_panel_rank
+Li,3,33.3;50.0;80.0,16,8,12,0.75,conditional_on_held_target_and_eligibility; not_universal_panel_rank
+Li,3,33.3;66.7;80.0,16,8,11,0.6875,conditional_on_held_target_and_eligibility; not_universal_panel_rank
+Li,3,50.0;66.7;80.0,16,0,2,0.125,conditional_on_held_target_and_eligibility; not_universal_panel_rank

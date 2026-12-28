@@ -1,0 +1,10 @@
+{
+  "original_predictions_reproduced": 168,
+  "outer_folds": 22,
+  "simulation_rows": 2240,
+  "analytic_mc_checks": 660,
+  "max_standardized_moment_difference": 3.9746862129000067,
+  "covariance_identity": true,
+  "source_difference_reconstruction": true,
+  "training_only_reselection": true
+}

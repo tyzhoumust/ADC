@@ -1,0 +1,9 @@
+{
+  "regression": "4 summary rows agree with prior run",
+  "rejections": [
+    "duplicate",
+    "nonfinite",
+    "empty"
+  ],
+  "status": "passed"
+}

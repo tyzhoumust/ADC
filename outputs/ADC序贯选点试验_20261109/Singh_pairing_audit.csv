@@ -1,0 +1,19 @@
+﻿study,figure,donor,recipient,p_positive_pct,dose_nM,total_initial_cells,negative_initial_cells,matched_untreated,p0_same_readout,mean_extraction,exact_time,strict_eligible
+Singh2016,7,N87,GFP-MCF7 low HER2,0,100,10000,10000.0,yes per Methods,yes fluorescence,provisional endpoint,unconfirmed,False
+Singh2016,7,N87,GFP-MCF7 low HER2,10,100,10000,9000.0,yes per Methods,yes fluorescence,provisional endpoint,unconfirmed,False
+Singh2016,7,N87,GFP-MCF7 low HER2,25,100,10000,7500.0,yes per Methods,yes fluorescence,provisional endpoint,unconfirmed,False
+Singh2016,7,N87,GFP-MCF7 low HER2,50,100,10000,5000.0,yes per Methods,yes fluorescence,provisional endpoint,unconfirmed,False
+Singh2016,7,N87,GFP-MCF7 low HER2,75,100,10000,2500.0,yes per Methods,yes fluorescence,provisional endpoint,unconfirmed,False
+Singh2016,7,N87,GFP-MCF7 low HER2,90,100,10000,999.9999999999998,yes per Methods,yes fluorescence,provisional endpoint,unconfirmed,False
+Singh2016,8,BT474,GFP-MCF7 low HER2,0,500,10000,10000.0,yes per Methods,yes fluorescence,pending,unconfirmed,False
+Singh2016,8,BT474,GFP-MCF7 low HER2,10,500,10000,9000.0,yes per Methods,yes fluorescence,pending,unconfirmed,False
+Singh2016,8,BT474,GFP-MCF7 low HER2,25,500,10000,7500.0,yes per Methods,yes fluorescence,pending,unconfirmed,False
+Singh2016,8,BT474,GFP-MCF7 low HER2,50,500,10000,5000.0,yes per Methods,yes fluorescence,pending,unconfirmed,False
+Singh2016,8,BT474,GFP-MCF7 low HER2,75,500,10000,2500.0,yes per Methods,yes fluorescence,pending,unconfirmed,False
+Singh2016,8,BT474,GFP-MCF7 low HER2,90,500,10000,999.9999999999998,yes per Methods,yes fluorescence,pending,unconfirmed,False
+Singh2016,8,SKBR3,GFP-MCF7 low HER2,0,500,10000,10000.0,yes per Methods,yes fluorescence,pending,unconfirmed,False
+Singh2016,8,SKBR3,GFP-MCF7 low HER2,10,500,10000,9000.0,yes per Methods,yes fluorescence,pending,unconfirmed,False
+Singh2016,8,SKBR3,GFP-MCF7 low HER2,25,500,10000,7500.0,yes per Methods,yes fluorescence,pending,unconfirmed,False
+Singh2016,8,SKBR3,GFP-MCF7 low HER2,50,500,10000,5000.0,yes per Methods,yes fluorescence,pending,unconfirmed,False
+Singh2016,8,SKBR3,GFP-MCF7 low HER2,75,500,10000,2500.0,yes per Methods,yes fluorescence,pending,unconfirmed,False
+Singh2016,8,SKBR3,GFP-MCF7 low HER2,90,500,10000,999.9999999999998,yes per Methods,yes fluorescence,pending,unconfirmed,False

@@ -1,0 +1,13 @@
+{
+  "test": "one fixed interior ratio at a time; same test point for all panels",
+  "budget": [
+    2,
+    3
+  ],
+  "baseline": "start at max; fill widest interval midpoint nearest available ratio, lower tie",
+  "oracle": "uses test value to select minimum expected MSE; optimistic diagnostic only",
+  "interpolation": "linear with p0=0",
+  "scope": "per-dose and per-sentinel oracle, NOT shared all-dose panel",
+  "noise": "Li only; Khera nominal only",
+  "date": "2026-11-28"
+}

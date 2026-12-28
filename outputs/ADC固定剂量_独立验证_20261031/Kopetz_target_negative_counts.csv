@@ -1,0 +1,19 @@
+﻿study,source_sheet,source_cell,dose_nM,time_h,p_positive_pct,treatment,duplicate_well_column,negative_cell_count,source_note,replicate_scope
+Kopetz2025,Figure 1b,D4,0,144,75,untreated,1,1546,Fig1b; high-ratio condition identified via Methods/figure,two duplicate wells of a representative experiment; not two independent experiments
+Kopetz2025,Figure 1b,E4,0,144,75,untreated,2,1535,Fig1b; high-ratio condition identified via Methods/figure,two duplicate wells of a representative experiment; not two independent experiments
+Kopetz2025,Figure 1b,D5,1,144,75,Precem-TcT,1,400,Fig1b; high-ratio condition identified via Methods/figure,two duplicate wells of a representative experiment; not two independent experiments
+Kopetz2025,Figure 1b,E5,1,144,75,Precem-TcT,2,493,Fig1b; high-ratio condition identified via Methods/figure,two duplicate wells of a representative experiment; not two independent experiments
+Kopetz2025,Figure 1b,D6,1,144,75,tusa.rav.a,1,1376,Fig1b; high-ratio condition identified via Methods/figure,two duplicate wells of a representative experiment; not two independent experiments
+Kopetz2025,Figure 1b,E6,1,144,75,tusa.rav.a,2,992,Fig1b; high-ratio condition identified via Methods/figure,two duplicate wells of a representative experiment; not two independent experiments
+Kopetz2025,Extended Data Figure 1,D5,0,144,42.857142857142854,untreated,1,3567,ExtendedData1; 750 positive + 1000 negative,two duplicate wells of a representative experiment; not two independent experiments
+Kopetz2025,Extended Data Figure 1,E5,0,144,42.857142857142854,untreated,2,3862,ExtendedData1; 750 positive + 1000 negative,two duplicate wells of a representative experiment; not two independent experiments
+Kopetz2025,Extended Data Figure 1,D6,1,144,42.857142857142854,Precem-TcT,1,1926,ExtendedData1; 750 positive + 1000 negative,two duplicate wells of a representative experiment; not two independent experiments
+Kopetz2025,Extended Data Figure 1,E6,1,144,42.857142857142854,Precem-TcT,2,1976,ExtendedData1; 750 positive + 1000 negative,two duplicate wells of a representative experiment; not two independent experiments
+Kopetz2025,Extended Data Figure 1,D7,1,144,42.857142857142854,tusa.rav.a,1,2936,ExtendedData1; 750 positive + 1000 negative,two duplicate wells of a representative experiment; not two independent experiments
+Kopetz2025,Extended Data Figure 1,E7,1,144,42.857142857142854,tusa.rav.a,2,3037,ExtendedData1; 750 positive + 1000 negative,two duplicate wells of a representative experiment; not two independent experiments
+Kopetz2025,Extended Data Figure 1,J5,0,144,0,untreated,1,3519,ExtendedData1; 1000 negative only,two duplicate wells of a representative experiment; not two independent experiments
+Kopetz2025,Extended Data Figure 1,K5,0,144,0,untreated,2,3771,ExtendedData1; 1000 negative only,two duplicate wells of a representative experiment; not two independent experiments
+Kopetz2025,Extended Data Figure 1,J6,1,144,0,Precem-TcT,1,3936,ExtendedData1; 1000 negative only,two duplicate wells of a representative experiment; not two independent experiments
+Kopetz2025,Extended Data Figure 1,K6,1,144,0,Precem-TcT,2,4151,ExtendedData1; 1000 negative only,two duplicate wells of a representative experiment; not two independent experiments
+Kopetz2025,Extended Data Figure 1,J7,1,144,0,tusa.rav.a,1,4183,ExtendedData1; 1000 negative only,two duplicate wells of a representative experiment; not two independent experiments
+Kopetz2025,Extended Data Figure 1,K7,1,144,0,tusa.rav.a,2,4054,ExtendedData1; 1000 negative only,two duplicate wells of a representative experiment; not two independent experiments

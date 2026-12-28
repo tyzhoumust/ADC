@@ -1,0 +1,24 @@
+[
+  {
+    "treatment": "Precem-TcT",
+    "dose_nM": 1,
+    "time_h": 144,
+    "p_pct": 42.857142857142854,
+    "negative_only_relative_viability_pct": 110.93278463648834,
+    "mixed_negative_relative_viability_pct": 52.52389285233544,
+    "extra_response_pp": 58.40889178415289,
+    "scope": "same Extended Data Fig1; ratio of duplicate-well means; descriptive only",
+    "caveat": "not independent biological replicates; same panel does not establish well pairing; total cell density differs; high-ratio Figure1b excluded"
+  },
+  {
+    "treatment": "tusa.rav.a",
+    "dose_nM": 1,
+    "time_h": 144,
+    "p_pct": 42.857142857142854,
+    "negative_only_relative_viability_pct": 112.99039780521262,
+    "mixed_negative_relative_viability_pct": 80.40113070399785,
+    "extra_response_pp": 32.58926710121477,
+    "scope": "same Extended Data Fig1; ratio of duplicate-well means; descriptive only",
+    "caveat": "not independent biological replicates; same panel does not establish well pairing; total cell density differs; high-ratio Figure1b excluded"
+  }
+]

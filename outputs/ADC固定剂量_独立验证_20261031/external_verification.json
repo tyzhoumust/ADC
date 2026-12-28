@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "external_study_count": 1,
+  "primary_fixed_total_panels": 6,
+  "secondary_fixed_negative_panels": 3,
+  "valid_nonzero_conditions": 36,
+  "excluded_p100_columns": 6,
+  "digitized_columns_including_controls": 51,
+  "exact_33_3_and_80_validation": false,
+  "mean_rule_equals_endpoint_baseline_all_panels": true,
+  "max_numpy_prediction_difference_pp": 7.275957614183426e-12,
+  "prediction_rows_not_samples": 189,
+  "frozen_protocol_sha256": "7a52009c120efeef70d99a1cdb37eb96dd4a1df653b297f5d2ac6dd372a4b64e",
+  "Li_source_script_sha256": "17fcd90789b994299027a36fb949d30370994279ba3e3d8c3d725676b612a5cd",
+  "figure_sha256": "01bcf883e077850a4f46caea87957c892caae357df308365b6a3acf5bd30250f",
+  "digitization_error": "deterministic +/-2 pixels per bar mean; not a statistical CI"
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "adc": "OBI-992",
+    "comparison": "weighted_ridge minus triangular",
+    "improved_orders": 19,
+    "total_orders": 20,
+    "mean_change": -2.053740253708354
+  },
+  {
+    "adc": "OBI-992",
+    "comparison": "weighted_ridge minus ridge",
+    "improved_orders": 12,
+    "total_orders": 20,
+    "mean_change": -0.016616514424266527
+  },
+  {
+    "adc": "OBI-992",
+    "comparison": "weighted_ridge minus GP_homoscedastic",
+    "improved_orders": 18,
+    "total_orders": 20,
+    "mean_change": -1.508515427661429
+  },
+  {
+    "adc": "OBI-992",
+    "comparison": "weighted_ridge minus GP_known_SEM",
+    "improved_orders": 19,
+    "total_orders": 20,
+    "mean_change": -1.7380530838914754
+  },
+  {
+    "adc": "Dato-DXd",
+    "comparison": "weighted_ridge minus triangular",
+    "improved_orders": 20,
+    "total_orders": 20,
+    "mean_change": -3.77994030764516
+  },
+  {
+    "adc": "Dato-DXd",
+    "comparison": "weighted_ridge minus ridge",
+    "improved_orders": 18,
+    "total_orders": 20,
+    "mean_change": -0.398307779884094
+  },
+  {
+    "adc": "Dato-DXd",
+    "comparison": "weighted_ridge minus GP_homoscedastic",
+    "improved_orders": 20,
+    "total_orders": 20,
+    "mean_change": -3.755245990710437
+  },
+  {
+    "adc": "Dato-DXd",
+    "comparison": "weighted_ridge minus GP_known_SEM",
+    "improved_orders": 20,
+    "total_orders": 20,
+    "mean_change": -3.3001132127054156
+  }
+]

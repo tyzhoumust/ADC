@@ -1,0 +1,428 @@
+{
+  "date": "2026-12-06",
+  "parent": {
+    "date": "2026-11-30",
+    "scope": "first mean prediction comparison only; not uncertainty validation or published-method reproduction",
+    "initial": [
+      0,
+      6,
+      12,
+      18,
+      1,
+      5,
+      19,
+      23
+    ],
+    "test": [
+      8,
+      9,
+      10,
+      14,
+      15,
+      16
+    ],
+    "orders": {
+      "previous": [
+        3,
+        21,
+        13,
+        17,
+        7,
+        11,
+        2,
+        4,
+        20,
+        22
+      ],
+      "reverse": [
+        22,
+        20,
+        4,
+        2,
+        11,
+        7,
+        17,
+        13,
+        21,
+        3
+      ],
+      "random_00": [
+        13,
+        3,
+        2,
+        7,
+        21,
+        11,
+        17,
+        4,
+        22,
+        20
+      ],
+      "random_01": [
+        20,
+        3,
+        22,
+        13,
+        2,
+        4,
+        7,
+        17,
+        21,
+        11
+      ],
+      "random_02": [
+        2,
+        3,
+        13,
+        4,
+        22,
+        20,
+        7,
+        17,
+        21,
+        11
+      ],
+      "random_03": [
+        20,
+        2,
+        11,
+        3,
+        21,
+        4,
+        7,
+        17,
+        22,
+        13
+      ],
+      "random_04": [
+        3,
+        20,
+        21,
+        11,
+        7,
+        13,
+        22,
+        4,
+        2,
+        17
+      ],
+      "random_05": [
+        7,
+        13,
+        3,
+        22,
+        20,
+        21,
+        17,
+        2,
+        11,
+        4
+      ],
+      "random_06": [
+        7,
+        21,
+        3,
+        13,
+        17,
+        20,
+        2,
+        11,
+        4,
+        22
+      ],
+      "random_07": [
+        13,
+        4,
+        11,
+        7,
+        22,
+        21,
+        20,
+        3,
+        2,
+        17
+      ],
+      "random_08": [
+        21,
+        13,
+        11,
+        7,
+        4,
+        22,
+        20,
+        3,
+        17,
+        2
+      ],
+      "random_09": [
+        11,
+        17,
+        7,
+        21,
+        4,
+        20,
+        13,
+        3,
+        22,
+        2
+      ],
+      "random_10": [
+        13,
+        2,
+        7,
+        4,
+        22,
+        11,
+        17,
+        21,
+        20,
+        3
+      ],
+      "random_11": [
+        13,
+        7,
+        20,
+        11,
+        22,
+        17,
+        2,
+        21,
+        4,
+        3
+      ],
+      "random_12": [
+        20,
+        2,
+        17,
+        4,
+        7,
+        13,
+        11,
+        22,
+        3,
+        21
+      ],
+      "random_13": [
+        3,
+        21,
+        22,
+        4,
+        2,
+        13,
+        20,
+        17,
+        11,
+        7
+      ],
+      "random_14": [
+        21,
+        11,
+        3,
+        22,
+        17,
+        2,
+        4,
+        20,
+        7,
+        13
+      ],
+      "random_15": [
+        4,
+        22,
+        13,
+        11,
+        3,
+        17,
+        7,
+        20,
+        21,
+        2
+      ],
+      "random_16": [
+        4,
+        3,
+        20,
+        7,
+        13,
+        21,
+        17,
+        22,
+        11,
+        2
+      ],
+      "random_17": [
+        22,
+        7,
+        11,
+        17,
+        20,
+        4,
+        2,
+        3,
+        21,
+        13
+      ],
+      "random_18": [
+        7,
+        3,
+        2,
+        13,
+        17,
+        21,
+        4,
+        11,
+        20,
+        22
+      ],
+      "random_19": [
+        2,
+        13,
+        3,
+        4,
+        22,
+        17,
+        11,
+        20,
+        7,
+        21
+      ]
+    },
+    "seed": 2026113007,
+    "budgets": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "models": [
+      "triangular",
+      "ridge",
+      "weighted_ridge"
+    ],
+    "GP_grid": [
+      [
+        "RBF",
+        0.2,
+        25.0
+      ],
+      [
+        "RBF",
+        0.2,
+        50.0
+      ],
+      [
+        "RBF",
+        0.2,
+        100.0
+      ],
+      [
+        "RBF",
+        0.5,
+        25.0
+      ],
+      [
+        "RBF",
+        0.5,
+        50.0
+      ],
+      [
+        "RBF",
+        0.5,
+        100.0
+      ],
+      [
+        "RBF",
+        1.0,
+        25.0
+      ],
+      [
+        "RBF",
+        1.0,
+        50.0
+      ],
+      [
+        "RBF",
+        1.0,
+        100.0
+      ],
+      [
+        "Matern32",
+        0.2,
+        25.0
+      ],
+      [
+        "Matern32",
+        0.2,
+        50.0
+      ],
+      [
+        "Matern32",
+        0.2,
+        100.0
+      ],
+      [
+        "Matern32",
+        0.5,
+        25.0
+      ],
+      [
+        "Matern32",
+        0.5,
+        50.0
+      ],
+      [
+        "Matern32",
+        0.5,
+        100.0
+      ],
+      [
+        "Matern32",
+        1.0,
+        25.0
+      ],
+      [
+        "Matern32",
+        1.0,
+        50.0
+      ],
+      [
+        "Matern32",
+        1.0,
+        100.0
+      ]
+    ],
+    "ridge_alphas": [
+      0.0001,
+      0.001,
+      0.01,
+      0.1,
+      1,
+      10
+    ],
+    "GP": "training-mean intercept; kernel distances in normalized log-dose,p; known SEM diagonal or pooled training SEM^2; no optimizer; explicit inner leave-one-out preprocessing",
+    "selection": "unweighted training LOO MSE; deterministic grid order ties; no outer-test tuning",
+    "primary": "per ADC equal-weight mean MAE over budgets 8..17 and 20 random orders; shared budget18 terminal reported separately; previous/reverse descriptive",
+    "limitation": "same Li development data, same initial geometry; orders not new independent studies; test SEM unused in this mean-only round"
+  },
+  "scenarios": [
+    {
+      "name": "rho0.0_digit2.0",
+      "rho": 0.0,
+      "digit": 2.0,
+      "eta": 0.0,
+      "scale": 1.0
+    }
+  ],
+  "draws": 20000,
+  "seed": 20261206,
+  "retune_each_draw": true,
+  "future": "independent n=3 mean; measurement noise integrated analytically; no future digitization",
+  "limitations": "figure centers proxy only; SEM fixed; same development data; intervals omit model discrepancy"
+}

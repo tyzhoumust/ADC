@@ -1,0 +1,55 @@
+{
+  "no_heldout_coculture_in_any_training": true,
+  "no_unselected_bar_weights": true,
+  "selection_uses_coordinates_only": true,
+  "no_outer_extrapolation": true,
+  "shared_control_cancellation_at_budget8": true,
+  "exact_covariance_identity": true,
+  "same_initial_final_predictions": true,
+  "risk_rows": 105560,
+  "prediction_rows": 9360,
+  "monte_carlo_spot_checks": [
+    {
+      "adc": "OBI-992",
+      "budget": 6,
+      "expected_mse": 346.04041889189006,
+      "simulated_mse": 352.25205077888893,
+      "mc_se": 3.104742005605745
+    },
+    {
+      "adc": "OBI-992",
+      "budget": 8,
+      "expected_mse": 92.69710918547389,
+      "simulated_mse": 92.4884454156187,
+      "mc_se": 0.6297834608924997
+    },
+    {
+      "adc": "OBI-992",
+      "budget": 18,
+      "expected_mse": 62.58074670587413,
+      "simulated_mse": 62.59221311070402,
+      "mc_se": 0.26947521899795734
+    },
+    {
+      "adc": "Dato-DXd",
+      "budget": 6,
+      "expected_mse": 108.322274065829,
+      "simulated_mse": 108.56701313923386,
+      "mc_se": 0.8693817912964574
+    },
+    {
+      "adc": "Dato-DXd",
+      "budget": 8,
+      "expected_mse": 127.84461368236367,
+      "simulated_mse": 127.06616317834008,
+      "mc_se": 0.6944107645983014
+    },
+    {
+      "adc": "Dato-DXd",
+      "budget": 18,
+      "expected_mse": 52.259114715802035,
+      "simulated_mse": 52.07068731567407,
+      "mc_se": 0.2505404347493342
+    }
+  ]
+}

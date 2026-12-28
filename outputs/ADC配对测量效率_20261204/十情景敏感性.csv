@@ -1,0 +1,9 @@
+﻿adc,model,min_fewer,max_fewer,min_median,max_median,scenarios_without_pairs
+OBI-992,ridge,18,20,4.0,8.0,0
+OBI-992,weighted_ridge,19,20,4.0,8.0,0
+OBI-992,GP_homoscedastic,2,16,0.0,3.5,0
+OBI-992,GP_known_SEM,4,16,0.0,3.0,0
+Dato-DXd,ridge,0,7,0.0,0.0,7
+Dato-DXd,weighted_ridge,14,17,1.0,2.5,0
+Dato-DXd,GP_homoscedastic,0,0,,,10
+Dato-DXd,GP_known_SEM,0,0,,,10

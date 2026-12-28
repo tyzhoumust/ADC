@@ -1,0 +1,36 @@
+[
+  {
+    "file": "tiles_metadata.txt",
+    "url": "https://www.ncbi.nlm.nih.gov/corecgi/tileshop/tileshop.fcgi?p=PMC3&id=5112145_nihms-819280-f0008.jpg",
+    "bytes": 15479,
+    "sha256": "bf71410579249d6bd7117676d1086bb28ffab6fc6a6bb2501a0b1bdb17912502",
+    "actual_format": "JPEG",
+    "image_size": [
+      246,
+      221
+    ],
+    "content_note": "JPEG thumbnail, not metadata"
+  },
+  {
+    "file": "zoom.html",
+    "url": "https://www.ncbi.nlm.nih.gov/core/lw/2.0/html/tileshop_pmc/tileshop_pmc_inline.html?p=PMC3&id=5112145_nihms-819280-f0008.jpg",
+    "bytes": 1865,
+    "sha256": "829435d2af2d4598f2695ce1600284ebe4868e725b17813dcc30cd592d97177e"
+  },
+  {
+    "file": "article.pdf",
+    "url": "https://europepmc.org/articles/PMC5112145?pdf=render",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "file": "publisher_fig8.png",
+    "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs10928-016-9495-8/MediaObjects/10928_2016_9495_Fig8_HTML.gif",
+    "bytes": 48444,
+    "sha256": "f32f9fd10b7c0c212a06fc996b33f9505df660d24b5c14f4d05a2f1d05d8c5ce",
+    "image_size": [
+      597,
+      539
+    ],
+    "actual_format": "PNG"
+  }
+]

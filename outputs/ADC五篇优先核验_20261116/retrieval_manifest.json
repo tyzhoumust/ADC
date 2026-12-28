@@ -1,0 +1,62 @@
+[
+  {
+    "file": "026_epmc.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A10.1016/j.jconrel.2025.113738",
+    "bytes": 9084,
+    "sha256": "0c49c9d0559669236c9266fd6ad9d60b85f6169b417f191383c5ae02aada6bad"
+  },
+  {
+    "file": "028_epmc.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A10.1158/1078-0432.CCR-23-1725",
+    "bytes": 13363,
+    "sha256": "7ff28b1343a8c39c8fa75ad64d219632c703b2e9e1cebf74d6c06305982db7ce"
+  },
+  {
+    "file": "028_figshare.json",
+    "url": "https://api.figshare.com/v2/articles/search",
+    "bytes": 971,
+    "sha256": "b5cec776a0f63fe7826858068259620247bbd8893f530a1011e9c58cb1c9212c"
+  },
+  {
+    "file": "035_epmc.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A10.1158/1535-7163.MCT-20-0618",
+    "bytes": 7076,
+    "sha256": "d4269de8f25bfd5a92840577c73bf2bd1766e803a75a50c60107e0bd1f9814b2"
+  },
+  {
+    "file": "035_figshare.json",
+    "url": "https://api.figshare.com/v2/articles/search",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "file": "044_epmc.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A10.1158/0008-5472.CAN-15-1795",
+    "bytes": 8147,
+    "sha256": "8408291a1528c5a7d28f2873d54505f72f173097b1c9ad36349a54711db597ac"
+  },
+  {
+    "file": "044_figshare.json",
+    "url": "https://api.figshare.com/v2/articles/search",
+    "bytes": 8688,
+    "sha256": "1b87ddd934f089ed60691c971accaf978671cb524ced9d752c493d5147c37bab"
+  },
+  {
+    "file": "079_epmc.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI%3A10.1158/1078-0432.CCR-24-0426",
+    "bytes": 13758,
+    "sha256": "17a000bf99b09bc567f2f092d3b16a15f51492cec7b0c0615445b9987f034860"
+  },
+  {
+    "file": "079_figshare.json",
+    "url": "https://api.figshare.com/v2/articles/search",
+    "bytes": 971,
+    "sha256": "b5cec776a0f63fe7826858068259620247bbd8893f530a1011e9c58cb1c9212c"
+  },
+  {
+    "file": "079_full.html",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11292202/",
+    "bytes": 21437,
+    "sha256": "d16e1329fc4b95e5077e9ebce9be75bb45dc9c8df58056246db8fd9a370c1651"
+  }
+]

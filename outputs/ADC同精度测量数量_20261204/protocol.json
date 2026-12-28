@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-04",
+  "thresholds_pp": [
+    5,
+    10,
+    15,
+    20
+  ],
+  "metrics": [
+    "MAE",
+    "mean_proxy_RMSE",
+    "future_mean_RMSE"
+  ],
+  "budgets": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "sustained": "earliest budget meeting target at every remaining budget through 18; retrospective, NOT deployable stopping",
+  "reference": "same ADC/scenario triangular at budget18",
+  "MC_guard": "future MSE difference plus 2*(SE_candidate+SE_reference)<=0; conservative numerical sensitivity, not confidence interval",
+  "limitations": "thresholds selected after previous aggregate results; descriptive development analysis, not independent preregistration; no test-driven tuning or order selection",
+  "source_sha256": "56c2bfbeab9a943583421810a06dbd6bce519ed97ddfea6365b7f7a033da2db6"
+}

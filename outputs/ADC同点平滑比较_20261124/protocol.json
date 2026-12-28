@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-24",
+  "seed": 20261124,
+  "draws": 20000,
+  "amplitude_pp": 50,
+  "length_scale_fraction": 0.4,
+  "mean_function": 0,
+  "anchor": "delta(0)=0 exact",
+  "kernel": "RBF conditioned on f(0)=0",
+  "tuning": "none; fixed exploratory prior, not selected on test results",
+  "rhos": [
+    -0.15,
+    0,
+    0.5
+  ],
+  "digit_halfwidth_pp": [
+    0,
+    2
+  ],
+  "budgets": [
+    2,
+    3
+  ],
+  "same_split": true,
+  "input_sha256": "879a856bff8b857715fb55c0d608d741791932b00bc1f96f2e09041223f1ce55",
+  "endpoints": [
+    "nominal_mean_proxy",
+    "joint_noisy_observation"
+  ],
+  "caution": "heldout SEM used only for scoring covariance; no true latent means or independent replicate observations available"
+}

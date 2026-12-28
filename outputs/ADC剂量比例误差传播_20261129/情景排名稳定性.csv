@@ -1,0 +1,10 @@
+﻿task,metric,dose_only,bilinear,quadratic_ridge,ridge_reselected
+dose,mean_proxy_RMSE,0,10,0,0
+dose,same_figure_RMSE,0,10,0,0
+dose,future_n3_mean_RMSE,0,10,0,0
+ratio,mean_proxy_RMSE,0,5,0,5
+ratio,same_figure_RMSE,0,10,0,0
+ratio,future_n3_mean_RMSE,0,5,0,5
+joint,mean_proxy_RMSE,0,10,0,0
+joint,same_figure_RMSE,0,10,0,0
+joint,future_n3_mean_RMSE,0,10,0,0

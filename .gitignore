@@ -1,0 +1,11 @@
+**/build_week*.py
+**/build_progress.py
+**/add_adc_visuals.py
+**/reorder_pp.py
+**/retrieve*.py
+**/get_figshare.py
+**/*.alignment.json
+**/*.collision.json
+**/figure_qa.json
+__pycache__/
+.venv/

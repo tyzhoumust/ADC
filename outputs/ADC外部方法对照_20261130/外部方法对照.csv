@@ -1,0 +1,6 @@
+﻿method,purpose,input,use,status,url
+Singh 2016 ADC PD,阳性/阴性细胞群体的时间过程与旁观杀伤,共培养时间过程及细胞群体数据,生物学直接相关对照；当前单时点稀疏网格不足以公平估计完整动态模型,已查原文；未复现,https://pmc.ncbi.nlm.nih.gov/articles/PMC5112145/
+SynBa,广义 Hill 剂量响应、贝叶斯效力/效能及协同不确定性,两药剂量响应矩阵及先验,可借鉴概率响应面；比例不是药物剂量，必须重写变量语义和边界,已定位作者代码和文档；未安装或复现,https://github.com/HaotingZhang1/SynBa
+bayesynergy,零交互基准加 GP 交互曲面；提供噪声模型设置,单药和两药联合响应；重复数据有助于噪声估计,可借鉴基准加残差及不确定性；不能把原零交互药物假设套入 p,已查作者 Advanced topics；少重复时异方差模型可能难辨识；未复现,https://ocbe-uio.github.io/bayesynergy/articles/Advanced_topics.html
+BATCHIE,贝叶斯后验驱动的批次实验选择，PDBAL,候选实验、已测响应、概率模型与批次约束,主动选点阶段的外部参照；不能把当前固定顺序试验称为 BATCHIE,已查论文与作者代码入口；未复现,https://github.com/tansey-lab/batchie
+标准 GP 回归,连续输入响应面预测,剂量、比例、已测均值；可指定逐点噪声方差,本轮加入可比的成熟统计基线；RBF 与 Matern 3/2 核，训练内部选参,本地 NumPy 实现标准预测均值；不是 SynBa/bayesynergy 原实现,https://scikit-learn.org/stable/modules/gaussian_process.html

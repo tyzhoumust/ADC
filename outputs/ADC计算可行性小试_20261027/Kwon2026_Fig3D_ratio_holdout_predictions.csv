@@ -1,0 +1,7 @@
+﻿dose_nM,train_p_positive,test_p_positive,observed_apparent_DeltaK_pp,predicted_proportional_p_pp,absolute_error_proportional_p_pp,predicted_no_p_effect_pp,absolute_error_no_p_effect_pp
+10,0.5,0.75,30.97,25.7,5.27,17.13,13.84
+10,0.75,0.5,17.13,20.65,3.52,30.97,13.84
+100,0.5,0.75,37.7,40.53,2.83,27.02,10.68
+100,0.75,0.5,27.02,25.13,1.89,37.7,10.68
+500,0.5,0.75,50.0,46.98,3.02,31.32,18.68
+500,0.75,0.5,31.32,33.33,2.01,50.0,18.68

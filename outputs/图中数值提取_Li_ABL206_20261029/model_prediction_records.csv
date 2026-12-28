@@ -1,0 +1,265 @@
+﻿study,adc,validation_task,model,held_out_dose_nM,held_out_p_positive_pct,observed_DeltaK_pp,predicted_DeltaK_pp,signed_error_pp,absolute_error_pp,approx_SEM_DeltaK_pp,absolute_error_over_approx_SEM,holdout_location
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,p-agnostic training mean,0.5,20.0,-6.7,29.95,36.65,36.65,12.3,2.98,p extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"linear p, free intercept",0.5,20.0,-6.7,-21.519,-14.819,14.819,12.3,1.205,p extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"quadratic p, anchored at zero",0.5,20.0,-6.7,-3.061,3.639,3.639,12.3,0.296,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"proportional p, through zero",0.5,20.0,-6.7,11.87,18.57,18.57,12.3,1.51,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,p-agnostic training mean,0.5,33.3,-3.0,29.025,32.025,32.025,9.2,3.481,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"linear p, free intercept",0.5,33.3,-3.0,5.578,8.578,8.578,9.2,0.932,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"quadratic p, anchored at zero",0.5,33.3,-3.0,3.123,6.123,6.123,9.2,0.666,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"proportional p, through zero",0.5,33.3,-3.0,20.699,23.699,23.699,9.2,2.576,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,p-agnostic training mean,0.5,50.0,19.5,23.4,3.9,3.9,8.1,0.481,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"linear p, free intercept",0.5,50.0,19.5,23.4,3.9,3.9,8.1,0.481,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"quadratic p, anchored at zero",0.5,50.0,19.5,13.073,-6.427,6.427,8.1,0.793,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"proportional p, through zero",0.5,50.0,19.5,30.23,10.73,10.73,8.1,1.325,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,p-agnostic training mean,0.5,66.7,42.0,17.775,-24.225,24.225,8.8,2.753,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"linear p, free intercept",0.5,66.7,42.0,42.575,0.575,0.575,8.8,0.065,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"quadratic p, anchored at zero",0.5,66.7,42.0,37.489,-4.511,4.511,8.8,0.513,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"proportional p, through zero",0.5,66.7,42.0,36.174,-5.826,5.826,8.8,0.662,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,p-agnostic training mean,0.5,80.0,61.3,12.95,-48.35,48.35,8.9,5.433,p extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"linear p, free intercept",0.5,80.0,61.3,53.742,-7.558,7.558,8.9,0.849,p extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"quadratic p, anchored at zero",0.5,80.0,61.3,73.777,12.477,12.477,8.9,1.402,p extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"proportional p, through zero",0.5,80.0,61.3,33.508,-27.792,27.792,8.9,3.123,p extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,p-agnostic training mean,1.0,20.0,-7.2,26.75,33.95,33.95,14.3,2.374,p extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"linear p, free intercept",1.0,20.0,-7.2,-19.346,-12.146,12.146,14.3,0.849,p extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"quadratic p, anchored at zero",1.0,20.0,-7.2,-3.15,4.05,4.05,14.3,0.283,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"proportional p, through zero",1.0,20.0,-7.2,10.607,17.807,17.807,14.3,1.245,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,p-agnostic training mean,1.0,33.3,-2.2,25.5,27.7,27.7,13.2,2.098,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"linear p, free intercept",1.0,33.3,-2.2,3.98,6.18,6.18,13.2,0.468,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"quadratic p, anchored at zero",1.0,33.3,-2.2,1.332,3.532,3.532,13.2,0.268,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"proportional p, through zero",1.0,33.3,-2.2,18.4,20.6,20.6,13.2,1.561,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,p-agnostic training mean,1.0,50.0,18.0,20.45,2.45,2.45,13.1,0.187,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"linear p, free intercept",1.0,50.0,18.0,20.45,2.45,2.45,13.1,0.187,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"quadratic p, anchored at zero",1.0,50.0,18.0,10.54,-7.46,7.46,13.1,0.569,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"proportional p, through zero",1.0,50.0,18.0,26.8,8.8,8.8,13.1,0.672,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,p-agnostic training mean,1.0,66.7,34.2,16.4,-17.8,17.8,13,1.369,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"linear p, free intercept",1.0,66.7,34.2,39.638,5.438,5.438,13,0.418,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"quadratic p, anchored at zero",1.0,66.7,34.2,34.825,0.625,0.625,13,0.048,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"proportional p, through zero",1.0,66.7,34.2,33.595,-0.605,0.605,13,0.047,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,p-agnostic training mean,1.0,80.0,57.0,10.7,-46.3,46.3,12.9,3.589,p extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"linear p, free intercept",1.0,80.0,57.0,45.526,-11.474,11.474,12.9,0.889,p extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"quadratic p, anchored at zero",1.0,80.0,57.0,61.417,4.417,4.417,12.9,0.342,p extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"proportional p, through zero",1.0,80.0,57.0,28.035,-28.965,28.965,12.9,2.245,p extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,p-agnostic training mean,2.0,20.0,16.7,56.375,39.675,39.675,11.9,3.334,p extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"linear p, free intercept",2.0,20.0,16.7,1.338,-15.362,15.362,11.9,1.291,p extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"quadratic p, anchored at zero",2.0,20.0,16.7,10.513,-6.187,6.187,11.9,0.52,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"proportional p, through zero",2.0,20.0,16.7,20.44,3.74,3.74,11.9,0.314,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,p-agnostic training mean,2.0,33.3,24.4,54.45,30.05,30.05,11.7,2.568,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"linear p, free intercept",2.0,33.3,24.4,28.499,4.099,4.099,11.7,0.35,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"quadratic p, anchored at zero",2.0,33.3,24.4,23.78,-0.62,0.62,11.7,0.053,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"proportional p, through zero",2.0,33.3,24.4,34.628,10.228,10.228,11.7,0.874,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,p-agnostic training mean,2.0,50.0,43.7,49.625,5.925,5.925,11,0.539,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"linear p, free intercept",2.0,50.0,43.7,49.625,5.925,5.925,11,0.539,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"quadratic p, anchored at zero",2.0,50.0,43.7,43.61,-0.09,0.09,11,0.008,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"proportional p, through zero",2.0,50.0,43.7,52.293,8.593,8.593,11,0.781,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,p-agnostic training mean,2.0,66.7,61.2,45.25,-15.95,15.95,11.5,1.387,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"linear p, free intercept",2.0,66.7,61.2,73.648,12.448,12.448,11.5,1.082,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"quadratic p, anchored at zero",2.0,66.7,61.2,71.394,10.194,10.194,11.5,0.886,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"proportional p, through zero",2.0,66.7,61.2,70.664,9.464,9.464,11.5,0.823,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,p-agnostic training mean,2.0,80.0,96.2,36.5,-59.7,59.7,11.3,5.283,p extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"linear p, free intercept",2.0,80.0,96.2,73.263,-22.937,22.937,11.3,2.03,p extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"quadratic p, anchored at zero",2.0,80.0,96.2,77.446,-18.754,18.754,11.3,1.66,p extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"proportional p, through zero",2.0,80.0,96.2,70.123,-26.077,26.077,11.3,2.308,p extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,p-agnostic training mean,5.0,20.0,12.8,45.7,32.9,32.9,5.9,5.576,p extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"linear p, free intercept",5.0,20.0,12.8,-6.506,-19.306,19.306,5.9,3.272,p extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"quadratic p, anchored at zero",5.0,20.0,12.8,5.399,-7.401,7.401,5.9,1.254,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"proportional p, through zero",5.0,20.0,12.8,16.914,4.114,4.114,5.9,0.697,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,p-agnostic training mean,5.0,33.3,14.8,45.2,30.4,30.4,7.2,4.222,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"linear p, free intercept",5.0,33.3,14.8,22.388,7.588,7.588,7.2,1.054,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"quadratic p, anchored at zero",5.0,33.3,14.8,17.684,2.884,2.884,7.2,0.401,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"proportional p, through zero",5.0,33.3,14.8,29.041,14.241,14.241,7.2,1.978,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,p-agnostic training mean,5.0,50.0,33.8,40.45,6.65,6.65,7.7,0.864,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"linear p, free intercept",5.0,50.0,33.8,40.45,6.65,6.65,7.7,0.864,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"quadratic p, anchored at zero",5.0,50.0,33.8,33.634,-0.166,0.166,7.7,0.022,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"proportional p, through zero",5.0,50.0,33.8,43.67,9.87,9.87,7.7,1.282,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,p-agnostic training mean,5.0,66.7,52.0,35.9,-16.1,16.1,4.4,3.659,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"linear p, free intercept",5.0,66.7,52.0,61.193,9.193,9.193,4.4,2.089,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"quadratic p, anchored at zero",5.0,66.7,52.0,58.604,6.604,6.604,4.4,1.501,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"proportional p, through zero",5.0,66.7,52.0,57.767,5.767,5.767,4.4,1.311,p interpolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,p-agnostic training mean,5.0,80.0,82.2,28.35,-53.85,53.85,4.2,12.821,p extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"linear p, free intercept",5.0,80.0,82.2,61.438,-20.762,20.762,4.2,4.943,p extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"quadratic p, anchored at zero",5.0,80.0,82.2,69.366,-12.834,12.834,4.2,3.056,p extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-p-at-known-dose,"proportional p, through zero",5.0,80.0,82.2,55.875,-26.325,26.325,4.2,6.268,p extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,p-agnostic training mean,0.5,20.0,-6.4,30.925,37.325,37.325,6.6,5.655,p extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"linear p, free intercept",0.5,20.0,-6.4,-24.811,-18.411,18.411,6.6,2.789,p extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"quadratic p, anchored at zero",0.5,20.0,-6.4,-4.325,2.075,2.075,6.6,0.314,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"proportional p, through zero",0.5,20.0,-6.4,12.374,18.774,18.774,6.6,2.845,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,p-agnostic training mean,0.5,33.3,-3.7,30.25,33.95,33.95,6.6,5.144,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"linear p, free intercept",0.5,33.3,-3.7,5.47,9.17,9.17,6.6,1.389,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"quadratic p, anchored at zero",0.5,33.3,-3.7,2.251,5.951,5.951,6.6,0.902,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"proportional p, through zero",0.5,33.3,-3.7,21.653,25.353,25.353,6.6,3.841,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,p-agnostic training mean,0.5,50.0,16.8,25.125,8.325,8.325,3.5,2.379,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"linear p, free intercept",0.5,50.0,16.8,25.125,8.325,8.325,3.5,2.379,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"quadratic p, anchored at zero",0.5,50.0,16.8,14.466,-2.334,2.334,3.5,0.667,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"proportional p, through zero",0.5,50.0,16.8,32.275,15.475,15.475,3.5,4.422,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,p-agnostic training mean,0.5,66.7,46.6,17.675,-28.925,28.925,3.8,7.612,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"linear p, free intercept",0.5,66.7,46.6,43.327,-3.273,3.273,3.8,0.861,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"quadratic p, anchored at zero",0.5,66.7,46.6,38.012,-8.588,8.588,3.8,2.26,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"proportional p, through zero",0.5,66.7,46.6,36.582,-10.018,10.018,3.8,2.636,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,p-agnostic training mean,0.5,80.0,64.0,13.325,-50.675,50.675,4,12.669,p extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"linear p, free intercept",0.5,80.0,64.0,56.878,-7.122,7.122,4,1.781,p extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"quadratic p, anchored at zero",0.5,80.0,64.0,80.587,16.587,16.587,4,4.147,p extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"proportional p, through zero",0.5,80.0,64.0,34.969,-29.031,29.031,4,7.258,p extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,p-agnostic training mean,1.0,20.0,0.8,37.85,37.05,37.05,4.9,7.561,p extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"linear p, free intercept",1.0,20.0,0.8,-18.609,-19.409,19.409,4.9,3.961,p extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"quadratic p, anchored at zero",1.0,20.0,0.8,-0.659,-1.459,1.459,4.9,0.298,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"proportional p, through zero",1.0,20.0,0.8,14.61,13.81,13.81,4.9,2.818,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,p-agnostic training mean,1.0,33.3,2.8,37.35,34.55,34.55,5.5,6.282,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"linear p, free intercept",1.0,33.3,2.8,12.512,9.712,9.712,5.5,1.766,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"quadratic p, anchored at zero",1.0,33.3,2.8,8.728,5.928,5.928,5.5,1.078,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"proportional p, through zero",1.0,33.3,2.8,25.393,22.593,22.593,5.5,4.108,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,p-agnostic training mean,1.0,50.0,25.6,31.65,6.05,6.05,5.9,1.025,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"linear p, free intercept",1.0,50.0,25.6,31.65,6.05,6.05,5.9,1.025,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"quadratic p, anchored at zero",1.0,50.0,25.6,21.751,-3.849,3.849,5.9,0.652,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"proportional p, through zero",1.0,50.0,25.6,37.618,12.018,12.018,5.9,2.037,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,p-agnostic training mean,1.0,66.7,49.0,25.8,-23.2,23.2,6,3.867,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"linear p, free intercept",1.0,66.7,49.0,52.607,3.607,3.607,6,0.601,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"quadratic p, anchored at zero",1.0,66.7,49.0,48.091,-0.909,0.909,6,0.152,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"proportional p, through zero",1.0,66.7,49.0,46.837,-2.163,2.163,6,0.36,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,p-agnostic training mean,1.0,80.0,74.0,19.55,-54.45,54.45,6.9,7.891,p extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"linear p, free intercept",1.0,80.0,74.0,60.13,-13.87,13.87,6.9,2.01,p extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"quadratic p, anchored at zero",1.0,80.0,74.0,77.6,3.6,3.6,6.9,0.522,p extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"proportional p, through zero",1.0,80.0,74.0,44.054,-29.946,29.946,6.9,4.34,p extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,p-agnostic training mean,2.0,20.0,17.8,47.875,30.075,30.075,5.8,5.185,p extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"linear p, free intercept",2.0,20.0,17.8,0.993,-16.807,16.807,5.8,2.898,p extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"quadratic p, anchored at zero",2.0,20.0,17.8,8.641,-9.159,9.159,5.8,1.579,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"proportional p, through zero",2.0,20.0,17.8,17.364,-0.436,0.436,5.8,0.075,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,p-agnostic training mean,2.0,33.3,22.8,46.625,23.825,23.825,4.7,5.069,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"linear p, free intercept",2.0,33.3,22.8,25.372,2.572,2.572,4.7,0.547,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"quadratic p, anchored at zero",2.0,33.3,22.8,20.268,-2.532,2.532,4.7,0.539,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"proportional p, through zero",2.0,33.3,22.8,29.426,6.626,6.626,4.7,1.41,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,p-agnostic training mean,2.0,50.0,31.8,44.375,12.575,12.575,6.5,1.935,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"linear p, free intercept",2.0,50.0,31.8,44.375,12.575,12.575,6.5,1.935,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"quadratic p, anchored at zero",2.0,50.0,31.8,40.728,8.928,8.928,6.5,1.374,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"proportional p, through zero",2.0,50.0,31.8,45.795,13.995,13.995,6.5,2.153,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,p-agnostic training mean,2.0,66.7,56.3,38.25,-18.05,18.05,5.3,3.406,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"linear p, free intercept",2.0,66.7,56.3,60.505,4.205,4.205,5.3,0.793,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"quadratic p, anchored at zero",2.0,66.7,56.3,59.22,2.92,2.92,5.3,0.551,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"proportional p, through zero",2.0,66.7,56.3,58.654,2.354,2.354,5.3,0.444,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,p-agnostic training mean,2.0,80.0,80.6,32.175,-48.425,48.425,4.5,10.761,p extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"linear p, free intercept",2.0,80.0,80.6,62.311,-18.289,18.289,4.5,4.064,p extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"quadratic p, anchored at zero",2.0,80.0,80.6,68.083,-12.517,12.517,4.5,2.781,p extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"proportional p, through zero",2.0,80.0,80.6,61.108,-19.492,19.492,4.5,4.332,p extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,p-agnostic training mean,5.0,20.0,23.8,58.45,34.65,34.65,5.1,6.794,p extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"linear p, free intercept",5.0,20.0,23.8,18.771,-5.029,5.029,5.1,0.986,p extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"quadratic p, anchored at zero",5.0,20.0,23.8,19.256,-4.544,4.544,5.1,0.891,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"proportional p, through zero",5.0,20.0,23.8,20.401,-3.399,3.399,5.1,0.666,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,p-agnostic training mean,5.0,33.3,36.2,55.35,19.15,19.15,6.9,2.775,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"linear p, free intercept",5.0,33.3,36.2,34.32,-1.88,1.88,6.9,0.273,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"quadratic p, anchored at zero",5.0,33.3,36.2,32.611,-3.589,3.589,6.9,0.52,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"proportional p, through zero",5.0,33.3,36.2,33.953,-2.247,2.247,6.9,0.326,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,p-agnostic training mean,5.0,50.0,42.8,53.7,10.9,10.9,5.6,1.946,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"linear p, free intercept",5.0,50.0,42.8,53.7,10.9,10.9,5.6,1.946,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"quadratic p, anchored at zero",5.0,50.0,42.8,55.175,12.375,12.375,5.6,2.21,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"proportional p, through zero",5.0,50.0,42.8,52.938,10.138,10.138,5.6,1.81,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,p-agnostic training mean,5.0,66.7,73.8,45.95,-27.85,27.85,6.2,4.492,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"linear p, free intercept",5.0,66.7,73.8,65.471,-8.329,8.329,6.2,1.343,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"quadratic p, anchored at zero",5.0,66.7,73.8,66.015,-7.785,7.785,6.2,1.256,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"proportional p, through zero",5.0,66.7,73.8,66.012,-7.788,7.788,6.2,1.256,p interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,p-agnostic training mean,5.0,80.0,81.0,44.15,-36.85,36.85,6,6.142,p extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"linear p, free intercept",5.0,80.0,81.0,81.822,0.822,0.822,6,0.137,p extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"quadratic p, anchored at zero",5.0,80.0,81.0,85.697,4.697,4.697,6,0.783,p extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-p-at-known-dose,"proportional p, through zero",5.0,80.0,81.0,82.707,1.707,1.707,6,0.284,p extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,separate log-dose line per p,0.5,20.0,-6.7,-9.444,-2.744,2.744,12.3,0.223,dose extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",0.5,20.0,-6.7,-4.306,2.394,2.394,12.3,0.195,dose extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,separate log-dose line per p,0.5,33.3,-3.0,-1.488,1.512,1.512,9.2,0.164,dose extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",0.5,33.3,-3.0,-0.113,2.887,2.887,9.2,0.314,dose extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,separate log-dose line per p,0.5,50.0,19.5,19.069,-0.431,0.431,8.1,0.053,dose extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",0.5,50.0,19.5,13.133,-6.367,6.367,8.1,0.786,dose extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,separate log-dose line per p,0.5,66.7,42.0,34.59,-7.41,7.41,8.8,0.842,dose extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",0.5,66.7,42.0,35.265,-6.735,6.735,8.8,0.765,dose extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,separate log-dose line per p,0.5,80.0,61.3,57.959,-3.341,3.341,8.9,0.375,dose extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",0.5,80.0,61.3,59.249,-2.051,2.051,8.9,0.23,dose extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,separate log-dose line per p,1.0,20.0,-7.2,2.692,9.892,9.892,14.3,0.692,dose interpolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",1.0,20.0,-7.2,2.203,9.403,9.403,14.3,0.658,dose interpolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,separate log-dose line per p,1.0,33.3,-2.2,7.398,9.598,9.598,13.2,0.727,dose interpolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",1.0,33.3,-2.2,9.714,11.914,11.914,13.2,0.903,dose interpolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,separate log-dose line per p,1.0,50.0,18.0,28.514,10.514,10.514,13.1,0.803,dose interpolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",1.0,50.0,18.0,25.985,7.985,7.985,13.1,0.61,dose interpolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,separate log-dose line per p,1.0,66.7,34.2,48.991,14.791,14.791,13,1.138,dose interpolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",1.0,66.7,34.2,49.87,15.67,15.67,13,1.205,dose interpolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,separate log-dose line per p,1.0,80.0,57.0,74.333,17.333,17.333,12.9,1.344,dose interpolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",1.0,80.0,57.0,74.339,17.339,17.339,12.9,1.344,dose interpolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,separate log-dose line per p,2.0,20.0,16.7,3.187,-13.513,13.513,11.9,1.136,dose interpolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",2.0,20.0,16.7,1.729,-14.971,14.971,11.9,1.258,dose interpolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,separate log-dose line per p,2.0,33.3,24.4,6.391,-18.009,18.009,11.7,1.539,dose interpolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",2.0,33.3,24.4,8.708,-15.692,15.692,11.7,1.341,dose interpolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,separate log-dose line per p,2.0,50.0,43.7,26.421,-17.279,17.279,11,1.571,dose interpolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",2.0,50.0,43.7,24.066,-19.634,19.634,11,1.785,dose interpolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,separate log-dose line per p,2.0,66.7,61.2,44.876,-16.324,16.324,11.5,1.419,dose interpolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",2.0,66.7,61.2,46.767,-14.433,14.433,11.5,1.255,dose interpolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,separate log-dose line per p,2.0,80.0,96.2,70.802,-25.398,25.398,11.3,2.248,dose interpolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",2.0,80.0,96.2,70.097,-26.103,26.103,11.3,2.31,dose interpolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,separate log-dose line per p,5.0,20.0,12.8,28.1,15.3,15.3,5.9,2.593,dose extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",5.0,20.0,12.8,19.823,7.023,7.023,5.9,1.19,dose extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,separate log-dose line per p,5.0,33.3,14.8,38.21,23.41,23.41,7.2,3.251,dose extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",5.0,33.3,14.8,35.195,20.395,20.395,7.2,2.833,dose extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,separate log-dose line per p,5.0,50.0,33.8,55.162,21.362,21.362,7.7,2.774,dose extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",5.0,50.0,33.8,56.973,23.173,23.173,7.7,3.01,dose extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,separate log-dose line per p,5.0,66.7,52.0,68.091,16.091,16.091,4.4,3.657,dose extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",5.0,66.7,52.0,81.509,29.509,29.509,4.4,6.707,dose extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,separate log-dose line per p,5.0,80.0,82.2,112.018,29.818,29.818,4.2,7.099,dose extrapolation
+Li Fig. 4A-B,OBI-992,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",5.0,80.0,82.2,103.022,20.822,20.822,4.2,4.958,dose extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,separate log-dose line per p,0.5,20.0,-6.4,-6.149,0.251,0.251,6.6,0.038,dose extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",0.5,20.0,-6.4,-8.263,-1.863,1.863,6.6,0.282,dose extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,separate log-dose line per p,0.5,33.3,-3.7,-9.245,-5.545,5.545,6.6,0.84,dose extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",0.5,33.3,-3.7,-4.106,-0.406,0.406,6.6,0.062,dose extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,separate log-dose line per p,0.5,50.0,16.8,17.689,0.889,0.889,3.5,0.254,dose extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",0.5,50.0,16.8,12.032,-4.768,4.768,3.5,1.362,dose extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,separate log-dose line per p,0.5,66.7,46.6,36.91,-9.69,9.69,3.8,2.55,dose extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",0.5,66.7,46.6,40.327,-6.273,6.273,3.8,1.651,dose extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,separate log-dose line per p,0.5,80.0,64.0,72.479,8.479,8.479,4,2.12,dose extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",0.5,80.0,64.0,71.556,7.556,7.556,4,1.889,dose extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,separate log-dose line per p,1.0,20.0,0.8,4.509,3.709,3.709,4.9,0.757,dose interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",1.0,20.0,0.8,2.91,2.11,2.11,4.9,0.431,dose interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,separate log-dose line per p,1.0,33.3,2.8,9.06,6.26,6.26,5.5,1.138,dose interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",1.0,33.3,2.8,10.469,7.669,7.669,5.5,1.394,dose interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,separate log-dose line per p,1.0,50.0,25.6,24.429,-1.171,1.171,5.9,0.198,dose interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",1.0,50.0,25.6,26.323,0.723,0.723,5.9,0.123,dose interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,separate log-dose line per p,1.0,66.7,49.0,52.771,3.771,3.771,6,0.629,dose interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",1.0,66.7,49.0,49.261,0.261,0.261,6,0.044,dose interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,separate log-dose line per p,1.0,80.0,74.0,71.04,-2.96,2.96,6.9,0.429,dose interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",1.0,80.0,74.0,72.596,-1.404,1.404,6.9,0.203,dose interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,separate log-dose line per p,2.0,20.0,17.8,11.232,-6.568,6.568,5.8,1.132,dose interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",2.0,20.0,17.8,9.442,-8.358,8.358,5.8,1.441,dose interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,separate log-dose line per p,2.0,33.3,22.8,18.719,-4.081,4.081,4.7,0.868,dose interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",2.0,33.3,22.8,19.368,-3.432,3.432,4.7,0.73,dose interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,separate log-dose line per p,2.0,50.0,31.8,32.737,0.937,0.937,6.5,0.144,dose interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",2.0,50.0,31.8,35.955,4.155,4.155,6.5,0.639,dose interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,separate log-dose line per p,2.0,66.7,56.3,61.292,4.992,4.992,5.3,0.942,dose interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",2.0,66.7,56.3,57.135,0.835,0.835,5.3,0.158,dose interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,separate log-dose line per p,2.0,80.0,80.6,75.655,-4.945,4.945,4.5,1.099,dose interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",2.0,80.0,80.6,77.288,-3.312,3.312,4.5,0.736,dose interpolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,separate log-dose line per p,5.0,20.0,23.8,32.162,8.362,8.362,5.1,1.64,dose extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",5.0,20.0,23.8,20.103,-3.697,3.697,5.1,0.725,dose extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,separate log-dose line per p,5.0,33.3,36.2,38.066,1.866,1.866,6.9,0.27,dose extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",5.0,33.3,36.2,33.851,-2.349,2.349,6.9,0.34,dose extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,separate log-dose line per p,5.0,50.0,42.8,42.148,-0.652,0.652,5.6,0.116,dose extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",5.0,50.0,42.8,51.542,8.742,8.742,5.6,1.561,dose extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,separate log-dose line per p,5.0,66.7,73.8,61.895,-11.905,11.905,6.2,1.92,dose extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",5.0,66.7,73.8,69.71,-4.09,4.09,6.2,0.66,dose extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,separate log-dose line per p,5.0,80.0,81.0,92.139,11.139,11.139,6,1.856,dose extrapolation
+Li Fig. 4A-B,Dato-DXd,leave-one-dose-layer-out,"p quadratic × linear log-dose, anchored p=0",5.0,80.0,81.0,84.52,3.52,3.52,6,0.587,dose extrapolation
+ABL206 Fig. 3D,ABL206,leave-one-p-at-known-dose,copy other p response,10.0,75.0,31.2,17.0,-14.2,14.2,,,p extrapolation
+ABL206 Fig. 3D,ABL206,leave-one-p-at-known-dose,"proportional p, through zero",10.0,75.0,31.2,25.5,-5.7,5.7,,,p extrapolation
+ABL206 Fig. 3D,ABL206,leave-one-p-at-known-dose,copy other p response,10.0,50.0,17.0,31.2,14.2,14.2,,,p extrapolation
+ABL206 Fig. 3D,ABL206,leave-one-p-at-known-dose,"proportional p, through zero",10.0,50.0,17.0,20.8,3.8,3.8,,,p interpolation
+ABL206 Fig. 3D,ABL206,leave-one-p-at-known-dose,copy other p response,100.0,75.0,38.0,26.8,-11.2,11.2,,,p extrapolation
+ABL206 Fig. 3D,ABL206,leave-one-p-at-known-dose,"proportional p, through zero",100.0,75.0,38.0,40.2,2.2,2.2,,,p extrapolation
+ABL206 Fig. 3D,ABL206,leave-one-p-at-known-dose,copy other p response,100.0,50.0,26.8,38.0,11.2,11.2,,,p extrapolation
+ABL206 Fig. 3D,ABL206,leave-one-p-at-known-dose,"proportional p, through zero",100.0,50.0,26.8,25.333,-1.467,1.467,,,p interpolation
+ABL206 Fig. 3D,ABL206,leave-one-p-at-known-dose,copy other p response,500.0,75.0,50.1,31.0,-19.1,19.1,,,p extrapolation
+ABL206 Fig. 3D,ABL206,leave-one-p-at-known-dose,"proportional p, through zero",500.0,75.0,50.1,46.5,-3.6,3.6,,,p extrapolation
+ABL206 Fig. 3D,ABL206,leave-one-p-at-known-dose,copy other p response,500.0,50.0,31.0,50.1,19.1,19.1,,,p extrapolation
+ABL206 Fig. 3D,ABL206,leave-one-p-at-known-dose,"proportional p, through zero",500.0,50.0,31.0,33.4,2.4,2.4,,,p interpolation
+ABL206 Fig. 3D,ABL206,leave-one-dose-layer-out,separate log-dose line per p,10.0,50.0,17.0,20.791,3.791,3.791,,,dose extrapolation
+ABL206 Fig. 3D,ABL206,leave-one-dose-layer-out,shared p × linear log-dose,10.0,50.0,17.0,15.946,-1.054,1.054,,,dose extrapolation
+ABL206 Fig. 3D,ABL206,leave-one-dose-layer-out,separate log-dose line per p,10.0,75.0,31.2,20.689,-10.511,10.511,,,dose extrapolation
+ABL206 Fig. 3D,ABL206,leave-one-dose-layer-out,shared p × linear log-dose,10.0,75.0,31.2,23.919,-7.281,7.281,,,dose extrapolation
+ABL206 Fig. 3D,ABL206,leave-one-dose-layer-out,separate log-dose line per p,100.0,50.0,26.8,25.24,-1.56,1.56,,,dose interpolation
+ABL206 Fig. 3D,ABL206,leave-one-dose-layer-out,shared p × linear log-dose,100.0,50.0,26.8,27.301,0.501,0.501,,,dose interpolation
+ABL206 Fig. 3D,ABL206,leave-one-dose-layer-out,separate log-dose line per p,100.0,75.0,38.0,42.324,4.324,4.324,,,dose interpolation
+ABL206 Fig. 3D,ABL206,leave-one-dose-layer-out,shared p × linear log-dose,100.0,75.0,38.0,40.951,2.951,2.951,,,dose interpolation
+ABL206 Fig. 3D,ABL206,leave-one-dose-layer-out,separate log-dose line per p,500.0,50.0,31.0,33.65,2.65,2.65,,,dose extrapolation
+ABL206 Fig. 3D,ABL206,leave-one-dose-layer-out,shared p × linear log-dose,500.0,50.0,31.0,30.086,-0.914,0.914,,,dose extrapolation
+ABL206 Fig. 3D,ABL206,leave-one-dose-layer-out,separate log-dose line per p,500.0,75.0,50.1,42.753,-7.347,7.347,,,dose extrapolation
+ABL206 Fig. 3D,ABL206,leave-one-dose-layer-out,shared p × linear log-dose,500.0,75.0,50.1,45.129,-4.971,4.971,,,dose extrapolation

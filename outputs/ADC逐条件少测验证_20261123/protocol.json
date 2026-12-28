@@ -1,0 +1,29 @@
+{
+  "seed": 20261123,
+  "draws": 10000,
+  "rhos": [
+    -0.15,
+    0,
+    0.5
+  ],
+  "digitization": [
+    0,
+    2
+  ],
+  "thresholds_pp": [
+    5,
+    10,
+    15
+  ],
+  "required_fraction": 0.9,
+  "strategies": [
+    "geometry"
+  ],
+  "budgets": [
+    2,
+    3
+  ],
+  "use": "retrospective development only; held-out observations used for scoring",
+  "shared_baseline": true,
+  "panel_reselected": false
+}

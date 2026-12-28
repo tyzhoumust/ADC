@@ -1,0 +1,962 @@
+[
+  {
+    "adc": "OBI-992",
+    "dose": 0.5,
+    "budget": 2,
+    "rho": -0.15,
+    "digit": 0,
+    "amplitude": 50,
+    "length_scale": 0.2,
+    "training_loo_score": 8.574221845108475
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 0.5,
+    "budget": 2,
+    "rho": -0.15,
+    "digit": 2,
+    "amplitude": 50,
+    "length_scale": 0.2,
+    "training_loo_score": 8.574609522193787
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 0.5,
+    "budget": 2,
+    "rho": 0,
+    "digit": 0,
+    "amplitude": 50,
+    "length_scale": 0.2,
+    "training_loo_score": 8.572289981533853
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 0.5,
+    "budget": 2,
+    "rho": 0,
+    "digit": 2,
+    "amplitude": 50,
+    "length_scale": 0.2,
+    "training_loo_score": 8.572677855014721
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 0.5,
+    "budget": 2,
+    "rho": 0.5,
+    "digit": 0,
+    "amplitude": 50,
+    "length_scale": 0.2,
+    "training_loo_score": 8.565839032287148
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 0.5,
+    "budget": 2,
+    "rho": 0.5,
+    "digit": 2,
+    "amplitude": 50,
+    "length_scale": 0.2,
+    "training_loo_score": 8.566227211886929
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 0.5,
+    "budget": 3,
+    "rho": -0.15,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 5.070939501264386
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 0.5,
+    "budget": 3,
+    "rho": -0.15,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 5.104235138978987
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 0.5,
+    "budget": 3,
+    "rho": 0,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 5.080203469221071
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 0.5,
+    "budget": 3,
+    "rho": 0,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 5.105422019794257
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 0.5,
+    "budget": 3,
+    "rho": 0.5,
+    "digit": 0,
+    "amplitude": 50,
+    "length_scale": 0.4,
+    "training_loo_score": 5.176065219069861
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 0.5,
+    "budget": 3,
+    "rho": 0.5,
+    "digit": 2,
+    "amplitude": 50,
+    "length_scale": 0.4,
+    "training_loo_score": 5.213664668711908
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 1,
+    "budget": 2,
+    "rho": -0.15,
+    "digit": 0,
+    "amplitude": 50,
+    "length_scale": 0.2,
+    "training_loo_score": 8.488688081895022
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 1,
+    "budget": 2,
+    "rho": -0.15,
+    "digit": 2,
+    "amplitude": 50,
+    "length_scale": 0.2,
+    "training_loo_score": 8.489137322831903
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 1,
+    "budget": 2,
+    "rho": 0,
+    "digit": 0,
+    "amplitude": 50,
+    "length_scale": 0.2,
+    "training_loo_score": 8.485163386956586
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 1,
+    "budget": 2,
+    "rho": 0,
+    "digit": 2,
+    "amplitude": 50,
+    "length_scale": 0.2,
+    "training_loo_score": 8.485614758755274
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 1,
+    "budget": 2,
+    "rho": 0.5,
+    "digit": 0,
+    "amplitude": 50,
+    "length_scale": 0.2,
+    "training_loo_score": 8.473285664993101
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 1,
+    "budget": 2,
+    "rho": 0.5,
+    "digit": 2,
+    "amplitude": 50,
+    "length_scale": 0.2,
+    "training_loo_score": 8.473743780760465
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 1,
+    "budget": 3,
+    "rho": -0.15,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 5.3055861550914445
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 1,
+    "budget": 3,
+    "rho": -0.15,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 5.340522209876336
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 1,
+    "budget": 3,
+    "rho": 0,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 5.213420849759727
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 1,
+    "budget": 3,
+    "rho": 0,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 5.2509930133136224
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 1,
+    "budget": 3,
+    "rho": 0.5,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 4.8950990880839615
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 1,
+    "budget": 3,
+    "rho": 0.5,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 4.931037788629208
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 2,
+    "budget": 2,
+    "rho": -0.15,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 8.241340619506229
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 2,
+    "budget": 2,
+    "rho": -0.15,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 8.239802711789347
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 2,
+    "budget": 2,
+    "rho": 0,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 8.238364832273565
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 2,
+    "budget": 2,
+    "rho": 0,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 8.236734412829211
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 2,
+    "budget": 2,
+    "rho": 0.5,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 8.229800045279287
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 2,
+    "budget": 2,
+    "rho": 0.5,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 8.227808782746832
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 2,
+    "budget": 3,
+    "rho": -0.15,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 5.416062237804361
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 2,
+    "budget": 3,
+    "rho": -0.15,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 5.427763960894147
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 2,
+    "budget": 3,
+    "rho": 0,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 5.360634675508909
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 2,
+    "budget": 3,
+    "rho": 0,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 5.371873847090328
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 2,
+    "budget": 3,
+    "rho": 0.5,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 5.158600191885806
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 2,
+    "budget": 3,
+    "rho": 0.5,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 5.153674571293361
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 5,
+    "budget": 2,
+    "rho": -0.15,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 8.470152889013715
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 5,
+    "budget": 2,
+    "rho": -0.15,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 8.466681679212854
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 5,
+    "budget": 2,
+    "rho": 0,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 8.47869327438643
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 5,
+    "budget": 2,
+    "rho": 0,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 8.4750450565015
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 5,
+    "budget": 2,
+    "rho": 0.5,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 8.510663202232301
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 5,
+    "budget": 2,
+    "rho": 0.5,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 8.506350999433105
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 5,
+    "budget": 3,
+    "rho": -0.15,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 5.882385344711096
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 5,
+    "budget": 3,
+    "rho": -0.15,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 5.904081700693657
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 5,
+    "budget": 3,
+    "rho": 0,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 5.756377666450507
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 5,
+    "budget": 3,
+    "rho": 0,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 5.781873261666576
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 5,
+    "budget": 3,
+    "rho": 0.5,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 5.117150100406882
+  },
+  {
+    "adc": "OBI-992",
+    "dose": 5,
+    "budget": 3,
+    "rho": 0.5,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 5.170364732323413
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 0.5,
+    "budget": 2,
+    "rho": -0.15,
+    "digit": 0,
+    "amplitude": 50,
+    "length_scale": 0.2,
+    "training_loo_score": 8.639087913747034
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 0.5,
+    "budget": 2,
+    "rho": -0.15,
+    "digit": 2,
+    "amplitude": 50,
+    "length_scale": 0.2,
+    "training_loo_score": 8.639420401908817
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 0.5,
+    "budget": 2,
+    "rho": 0,
+    "digit": 0,
+    "amplitude": 50,
+    "length_scale": 0.2,
+    "training_loo_score": 8.638063444955892
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 0.5,
+    "budget": 2,
+    "rho": 0,
+    "digit": 2,
+    "amplitude": 50,
+    "length_scale": 0.2,
+    "training_loo_score": 8.638396598561458
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 0.5,
+    "budget": 2,
+    "rho": 0.5,
+    "digit": 0,
+    "amplitude": 50,
+    "length_scale": 0.2,
+    "training_loo_score": 8.63463161134468
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 0.5,
+    "budget": 2,
+    "rho": 0.5,
+    "digit": 2,
+    "amplitude": 50,
+    "length_scale": 0.2,
+    "training_loo_score": 8.634966998690944
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 0.5,
+    "budget": 3,
+    "rho": -0.15,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 4.823357934537698
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 0.5,
+    "budget": 3,
+    "rho": -0.15,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 4.898143131818134
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 0.5,
+    "budget": 3,
+    "rho": 0,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 4.765993436908748
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 0.5,
+    "budget": 3,
+    "rho": 0,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 4.844133055730366
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 0.5,
+    "budget": 3,
+    "rho": 0.5,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 4.5687253663079135
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 0.5,
+    "budget": 3,
+    "rho": 0.5,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 4.656887783293841
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 1,
+    "budget": 2,
+    "rho": -0.15,
+    "digit": 0,
+    "amplitude": 50,
+    "length_scale": 0.2,
+    "training_loo_score": 8.877272274941982
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 1,
+    "budget": 2,
+    "rho": -0.15,
+    "digit": 2,
+    "amplitude": 50,
+    "length_scale": 0.2,
+    "training_loo_score": 8.877238265813647
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 1,
+    "budget": 2,
+    "rho": 0,
+    "digit": 0,
+    "amplitude": 50,
+    "length_scale": 0.2,
+    "training_loo_score": 8.87794359303038
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 1,
+    "budget": 2,
+    "rho": 0,
+    "digit": 2,
+    "amplitude": 50,
+    "length_scale": 0.2,
+    "training_loo_score": 8.877905083831228
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 1,
+    "budget": 2,
+    "rho": 0.5,
+    "digit": 0,
+    "amplitude": 50,
+    "length_scale": 0.2,
+    "training_loo_score": 8.880274183357926
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 1,
+    "budget": 2,
+    "rho": 0.5,
+    "digit": 2,
+    "amplitude": 50,
+    "length_scale": 0.2,
+    "training_loo_score": 8.88022018227675
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 1,
+    "budget": 3,
+    "rho": -0.15,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 4.9665884641582965
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 1,
+    "budget": 3,
+    "rho": -0.15,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 5.020780942369558
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 1,
+    "budget": 3,
+    "rho": 0,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 4.8741512190429415
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 1,
+    "budget": 3,
+    "rho": 0,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 4.929418076787371
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 1,
+    "budget": 3,
+    "rho": 0.5,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 4.598473661068305
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 1,
+    "budget": 3,
+    "rho": 0.5,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 4.624387036677727
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 2,
+    "budget": 2,
+    "rho": -0.15,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 7.383038901457965
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 2,
+    "budget": 2,
+    "rho": -0.15,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 7.384963712018734
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 2,
+    "budget": 2,
+    "rho": 0,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 7.3810065005452925
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 2,
+    "budget": 2,
+    "rho": 0,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 7.382929816692169
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 2,
+    "budget": 2,
+    "rho": 0.5,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 7.374211987583413
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 2,
+    "budget": 2,
+    "rho": 0.5,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.8,
+    "training_loo_score": 7.376129426138107
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 2,
+    "budget": 3,
+    "rho": -0.15,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.4,
+    "training_loo_score": 7.236572830309023
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 2,
+    "budget": 3,
+    "rho": -0.15,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.4,
+    "training_loo_score": 7.236190520009511
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 2,
+    "budget": 3,
+    "rho": 0,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.4,
+    "training_loo_score": 7.236244373190189
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 2,
+    "budget": 3,
+    "rho": 0,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.4,
+    "training_loo_score": 7.235774032463698
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 2,
+    "budget": 3,
+    "rho": 0.5,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.4,
+    "training_loo_score": 7.235702815946823
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 2,
+    "budget": 3,
+    "rho": 0.5,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.4,
+    "training_loo_score": 7.2349121497671005
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 5,
+    "budget": 2,
+    "rho": -0.15,
+    "digit": 0,
+    "amplitude": 50,
+    "length_scale": 0.8,
+    "training_loo_score": 5.947808030950684
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 5,
+    "budget": 2,
+    "rho": -0.15,
+    "digit": 2,
+    "amplitude": 50,
+    "length_scale": 0.8,
+    "training_loo_score": 5.968389173168986
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 5,
+    "budget": 2,
+    "rho": 0,
+    "digit": 0,
+    "amplitude": 50,
+    "length_scale": 0.8,
+    "training_loo_score": 5.889557372042255
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 5,
+    "budget": 2,
+    "rho": 0,
+    "digit": 2,
+    "amplitude": 50,
+    "length_scale": 0.8,
+    "training_loo_score": 5.911199910369183
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 5,
+    "budget": 2,
+    "rho": 0.5,
+    "digit": 0,
+    "amplitude": 50,
+    "length_scale": 0.8,
+    "training_loo_score": 5.671929558898908
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 5,
+    "budget": 2,
+    "rho": 0.5,
+    "digit": 2,
+    "amplitude": 50,
+    "length_scale": 0.8,
+    "training_loo_score": 5.697919833626637
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 5,
+    "budget": 3,
+    "rho": -0.15,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.4,
+    "training_loo_score": 7.391532744545363
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 5,
+    "budget": 3,
+    "rho": -0.15,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.4,
+    "training_loo_score": 7.389062314665362
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 5,
+    "budget": 3,
+    "rho": 0,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.4,
+    "training_loo_score": 7.396861319226147
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 5,
+    "budget": 3,
+    "rho": 0,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.4,
+    "training_loo_score": 7.3941067522139905
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 5,
+    "budget": 3,
+    "rho": 0.5,
+    "digit": 0,
+    "amplitude": 100,
+    "length_scale": 0.4,
+    "training_loo_score": 7.41908466872847
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose": 5,
+    "budget": 3,
+    "rho": 0.5,
+    "digit": 2,
+    "amplitude": 100,
+    "length_scale": 0.4,
+    "training_loo_score": 7.415207245200115
+  }
+]

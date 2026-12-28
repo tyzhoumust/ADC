@@ -1,0 +1,11 @@
+{
+  "draws_per_scenario": 5000,
+  "seed": 20261117,
+  "scenarios": 6,
+  "curves": 8,
+  "shared_baseline": true,
+  "variance_check": "passed",
+  "type": "conditional sensitivity only; not CI",
+  "panel_reselected": false,
+  "Khera": "not run: SEM and covariance unconfirmed"
+}

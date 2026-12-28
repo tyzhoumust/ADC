@@ -1,0 +1,7 @@
+{
+  "outer_range_and_disjoint_checks": 22,
+  "predictions": 168,
+  "outer_fits": 22,
+  "leakage_control": "hyperparameters and scaling use training only",
+  "same_model_test_points": true
+}

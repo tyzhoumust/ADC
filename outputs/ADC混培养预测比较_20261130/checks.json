@@ -1,0 +1,8 @@
+{
+  "rows": 660,
+  "point_predictions": 3960,
+  "baseline_MAE_reproduced": true,
+  "all_controls_fixed": true,
+  "test_not_acquired": true,
+  "retuning_per_draw": true
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "budget": 2,
+    "endpoint": "nominal_mean_proxy",
+    "rho": -0.15,
+    "digit": 0,
+    "linear_rmse": 9.64550664147596,
+    "gp_rmse": 9.965361709624565,
+    "gp_wins": 2,
+    "curves": 8
+  },
+  {
+    "budget": 2,
+    "endpoint": "nominal_mean_proxy",
+    "rho": -0.15,
+    "digit": 2,
+    "linear_rmse": 9.733907929856182,
+    "gp_rmse": 10.04312067788284,
+    "gp_wins": 2,
+    "curves": 8
+  },
+  {
+    "budget": 2,
+    "endpoint": "nominal_mean_proxy",
+    "rho": 0,
+    "digit": 0,
+    "linear_rmse": 9.36300394139109,
+    "gp_rmse": 9.72607034966595,
+    "gp_wins": 2,
+    "curves": 8
+  },
+  {
+    "budget": 2,
+    "endpoint": "nominal_mean_proxy",
+    "rho": 0,
+    "digit": 2,
+    "linear_rmse": 9.454047176879609,
+    "gp_rmse": 9.807365200424456,
+    "gp_wins": 2,
+    "curves": 8
+  },
+  {
+    "budget": 2,
+    "endpoint": "nominal_mean_proxy",
+    "rho": 0.5,
+    "digit": 0,
+    "linear_rmse": 8.352603841058544,
+    "gp_rmse": 8.8226671879366,
+    "gp_wins": 2,
+    "curves": 8
+  },
+  {
+    "budget": 2,
+    "endpoint": "nominal_mean_proxy",
+    "rho": 0.5,
+    "digit": 2,
+    "linear_rmse": 8.454534649631885,
+    "gp_rmse": 8.919605069328215,
+    "gp_wins": 2,
+    "curves": 8
+  },
+  {
+    "budget": 2,
+    "endpoint": "joint_noisy_observation",
+    "rho": -0.15,
+    "digit": 0,
+    "linear_rmse": 8.642767094810013,
+    "gp_rmse": 9.189666937168337,
+    "gp_wins": 1,
+    "curves": 8
+  },
+  {
+    "budget": 2,
+    "endpoint": "joint_noisy_observation",
+    "rho": -0.15,
+    "digit": 2,
+    "linear_rmse": 8.761598596126506,
+    "gp_rmse": 9.302634995906095,
+    "gp_wins": 1,
+    "curves": 8
+  },
+  {
+    "budget": 2,
+    "endpoint": "joint_noisy_observation",
+    "rho": 0,
+    "digit": 0,
+    "linear_rmse": 8.386741957062524,
+    "gp_rmse": 8.919710277901364,
+    "gp_wins": 1,
+    "curves": 8
+  },
+  {
+    "budget": 2,
+    "endpoint": "joint_noisy_observation",
+    "rho": 0,
+    "digit": 2,
+    "linear_rmse": 8.509149637823286,
+    "gp_rmse": 9.036155308371852,
+    "gp_wins": 1,
+    "curves": 8
+  },
+  {
+    "budget": 2,
+    "endpoint": "joint_noisy_observation",
+    "rho": 0.5,
+    "digit": 0,
+    "linear_rmse": 7.470218603568015,
+    "gp_rmse": 7.959209765237562,
+    "gp_wins": 2,
+    "curves": 8
+  },
+  {
+    "budget": 2,
+    "endpoint": "joint_noisy_observation",
+    "rho": 0.5,
+    "digit": 2,
+    "linear_rmse": 7.607388046472252,
+    "gp_rmse": 8.090477207783932,
+    "gp_wins": 2,
+    "curves": 8
+  },
+  {
+    "budget": 3,
+    "endpoint": "nominal_mean_proxy",
+    "rho": -0.15,
+    "digit": 0,
+    "linear_rmse": 8.793871563501037,
+    "gp_rmse": 9.205184619608989,
+    "gp_wins": 3,
+    "curves": 8
+  },
+  {
+    "budget": 3,
+    "endpoint": "nominal_mean_proxy",
+    "rho": -0.15,
+    "digit": 2,
+    "linear_rmse": 8.877917548544595,
+    "gp_rmse": 9.304930984346274,
+    "gp_wins": 3,
+    "curves": 8
+  },
+  {
+    "budget": 3,
+    "endpoint": "nominal_mean_proxy",
+    "rho": 0,
+    "digit": 0,
+    "linear_rmse": 8.5449823270066,
+    "gp_rmse": 9.038070807769074,
+    "gp_wins": 2,
+    "curves": 8
+  },
+  {
+    "budget": 3,
+    "endpoint": "nominal_mean_proxy",
+    "rho": 0,
+    "digit": 2,
+    "linear_rmse": 8.631452131145664,
+    "gp_rmse": 9.138010481651008,
+    "gp_wins": 3,
+    "curves": 8
+  },
+  {
+    "budget": 3,
+    "endpoint": "nominal_mean_proxy",
+    "rho": 0.5,
+    "digit": 0,
+    "linear_rmse": 7.657145417660444,
+    "gp_rmse": 8.50482203130891,
+    "gp_wins": 2,
+    "curves": 8
+  },
+  {
+    "budget": 3,
+    "endpoint": "nominal_mean_proxy",
+    "rho": 0.5,
+    "digit": 2,
+    "linear_rmse": 7.753522997360762,
+    "gp_rmse": 8.59536409694418,
+    "gp_wins": 1,
+    "curves": 8
+  },
+  {
+    "budget": 3,
+    "endpoint": "joint_noisy_observation",
+    "rho": -0.15,
+    "digit": 0,
+    "linear_rmse": 8.320761576035695,
+    "gp_rmse": 9.532488752602847,
+    "gp_wins": 2,
+    "curves": 8
+  },
+  {
+    "budget": 3,
+    "endpoint": "joint_noisy_observation",
+    "rho": -0.15,
+    "digit": 2,
+    "linear_rmse": 8.441140246505116,
+    "gp_rmse": 9.625921329750627,
+    "gp_wins": 2,
+    "curves": 8
+  },
+  {
+    "budget": 3,
+    "endpoint": "joint_noisy_observation",
+    "rho": 0,
+    "digit": 0,
+    "linear_rmse": 8.02957780587665,
+    "gp_rmse": 9.196249221363123,
+    "gp_wins": 2,
+    "curves": 8
+  },
+  {
+    "budget": 3,
+    "endpoint": "joint_noisy_observation",
+    "rho": 0,
+    "digit": 2,
+    "linear_rmse": 8.154256262625262,
+    "gp_rmse": 9.296213734159467,
+    "gp_wins": 2,
+    "curves": 8
+  },
+  {
+    "budget": 3,
+    "endpoint": "joint_noisy_observation",
+    "rho": 0.5,
+    "digit": 0,
+    "linear_rmse": 6.971676617472281,
+    "gp_rmse": 8.107224542863845,
+    "gp_wins": 2,
+    "curves": 8
+  },
+  {
+    "budget": 3,
+    "endpoint": "joint_noisy_observation",
+    "rho": 0.5,
+    "digit": 2,
+    "linear_rmse": 7.11491744959463,
+    "gp_rmse": 8.224423030615245,
+    "gp_wins": 2,
+    "curves": 8
+  }
+]

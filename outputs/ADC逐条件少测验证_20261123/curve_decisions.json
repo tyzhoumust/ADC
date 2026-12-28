@@ -1,0 +1,242 @@
+[
+  {
+    "adc": "OBI-992",
+    "dose_nM": 0.5,
+    "threshold_pp": 5,
+    "minimum_tested_budget": null,
+    "worst_scenario_pass_fraction_2": 0.1534,
+    "worst_scenario_pass_fraction_3": 0.1965,
+    "status": "现有证据暂不支持2或3档",
+    "scope": "开发数据；不是前瞻停测规则"
+  },
+  {
+    "adc": "OBI-992",
+    "dose_nM": 0.5,
+    "threshold_pp": 10,
+    "minimum_tested_budget": null,
+    "worst_scenario_pass_fraction_2": 0.5247,
+    "worst_scenario_pass_fraction_3": 0.5412,
+    "status": "现有证据暂不支持2或3档",
+    "scope": "开发数据；不是前瞻停测规则"
+  },
+  {
+    "adc": "OBI-992",
+    "dose_nM": 0.5,
+    "threshold_pp": 15,
+    "minimum_tested_budget": null,
+    "worst_scenario_pass_fraction_2": 0.7688,
+    "worst_scenario_pass_fraction_3": 0.768,
+    "status": "现有证据暂不支持2或3档",
+    "scope": "开发数据；不是前瞻停测规则"
+  },
+  {
+    "adc": "OBI-992",
+    "dose_nM": 1,
+    "threshold_pp": 5,
+    "minimum_tested_budget": null,
+    "worst_scenario_pass_fraction_2": 0.0782,
+    "worst_scenario_pass_fraction_3": 0.1374,
+    "status": "现有证据暂不支持2或3档",
+    "scope": "开发数据；不是前瞻停测规则"
+  },
+  {
+    "adc": "OBI-992",
+    "dose_nM": 1,
+    "threshold_pp": 10,
+    "minimum_tested_budget": null,
+    "worst_scenario_pass_fraction_2": 0.3988,
+    "worst_scenario_pass_fraction_3": 0.456,
+    "status": "现有证据暂不支持2或3档",
+    "scope": "开发数据；不是前瞻停测规则"
+  },
+  {
+    "adc": "OBI-992",
+    "dose_nM": 1,
+    "threshold_pp": 15,
+    "minimum_tested_budget": null,
+    "worst_scenario_pass_fraction_2": 0.7321,
+    "worst_scenario_pass_fraction_3": 0.7459,
+    "status": "现有证据暂不支持2或3档",
+    "scope": "开发数据；不是前瞻停测规则"
+  },
+  {
+    "adc": "OBI-992",
+    "dose_nM": 2,
+    "threshold_pp": 5,
+    "minimum_tested_budget": null,
+    "worst_scenario_pass_fraction_2": 0.0,
+    "worst_scenario_pass_fraction_3": 0.0036,
+    "status": "现有证据暂不支持2或3档",
+    "scope": "开发数据；不是前瞻停测规则"
+  },
+  {
+    "adc": "OBI-992",
+    "dose_nM": 2,
+    "threshold_pp": 10,
+    "minimum_tested_budget": null,
+    "worst_scenario_pass_fraction_2": 0.0382,
+    "worst_scenario_pass_fraction_3": 0.2428,
+    "status": "现有证据暂不支持2或3档",
+    "scope": "开发数据；不是前瞻停测规则"
+  },
+  {
+    "adc": "OBI-992",
+    "dose_nM": 2,
+    "threshold_pp": 15,
+    "minimum_tested_budget": null,
+    "worst_scenario_pass_fraction_2": 0.5139,
+    "worst_scenario_pass_fraction_3": 0.7616,
+    "status": "现有证据暂不支持2或3档",
+    "scope": "开发数据；不是前瞻停测规则"
+  },
+  {
+    "adc": "OBI-992",
+    "dose_nM": 5,
+    "threshold_pp": 5,
+    "minimum_tested_budget": null,
+    "worst_scenario_pass_fraction_2": 0.0027,
+    "worst_scenario_pass_fraction_3": 0.0758,
+    "status": "现有证据暂不支持2或3档",
+    "scope": "开发数据；不是前瞻停测规则"
+  },
+  {
+    "adc": "OBI-992",
+    "dose_nM": 5,
+    "threshold_pp": 10,
+    "minimum_tested_budget": null,
+    "worst_scenario_pass_fraction_2": 0.2199,
+    "worst_scenario_pass_fraction_3": 0.4683,
+    "status": "现有证据暂不支持2或3档",
+    "scope": "开发数据；不是前瞻停测规则"
+  },
+  {
+    "adc": "OBI-992",
+    "dose_nM": 5,
+    "threshold_pp": 15,
+    "minimum_tested_budget": null,
+    "worst_scenario_pass_fraction_2": 0.6613,
+    "worst_scenario_pass_fraction_3": 0.8377,
+    "status": "现有证据暂不支持2或3档",
+    "scope": "开发数据；不是前瞻停测规则"
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose_nM": 0.5,
+    "threshold_pp": 5,
+    "minimum_tested_budget": null,
+    "worst_scenario_pass_fraction_2": 0.2137,
+    "worst_scenario_pass_fraction_3": 0.302,
+    "status": "现有证据暂不支持2或3档",
+    "scope": "开发数据；不是前瞻停测规则"
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose_nM": 0.5,
+    "threshold_pp": 10,
+    "minimum_tested_budget": null,
+    "worst_scenario_pass_fraction_2": 0.6971,
+    "worst_scenario_pass_fraction_3": 0.7495,
+    "status": "现有证据暂不支持2或3档",
+    "scope": "开发数据；不是前瞻停测规则"
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose_nM": 0.5,
+    "threshold_pp": 15,
+    "minimum_tested_budget": 2,
+    "worst_scenario_pass_fraction_2": 0.9152,
+    "worst_scenario_pass_fraction_3": 0.9253,
+    "status": "回顾性情景支持",
+    "scope": "开发数据；不是前瞻停测规则"
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose_nM": 1,
+    "threshold_pp": 5,
+    "minimum_tested_budget": null,
+    "worst_scenario_pass_fraction_2": 0.2518,
+    "worst_scenario_pass_fraction_3": 0.4195,
+    "status": "现有证据暂不支持2或3档",
+    "scope": "开发数据；不是前瞻停测规则"
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose_nM": 1,
+    "threshold_pp": 10,
+    "minimum_tested_budget": null,
+    "worst_scenario_pass_fraction_2": 0.7362,
+    "worst_scenario_pass_fraction_3": 0.8583,
+    "status": "现有证据暂不支持2或3档",
+    "scope": "开发数据；不是前瞻停测规则"
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose_nM": 1,
+    "threshold_pp": 15,
+    "minimum_tested_budget": 2,
+    "worst_scenario_pass_fraction_2": 0.9498,
+    "worst_scenario_pass_fraction_3": 0.978,
+    "status": "回顾性情景支持",
+    "scope": "开发数据；不是前瞻停测规则"
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose_nM": 2,
+    "threshold_pp": 5,
+    "minimum_tested_budget": null,
+    "worst_scenario_pass_fraction_2": 0.0076,
+    "worst_scenario_pass_fraction_3": 0.3484,
+    "status": "现有证据暂不支持2或3档",
+    "scope": "开发数据；不是前瞻停测规则"
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose_nM": 2,
+    "threshold_pp": 10,
+    "minimum_tested_budget": null,
+    "worst_scenario_pass_fraction_2": 0.2364,
+    "worst_scenario_pass_fraction_3": 0.8328,
+    "status": "现有证据暂不支持2或3档",
+    "scope": "开发数据；不是前瞻停测规则"
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose_nM": 2,
+    "threshold_pp": 15,
+    "minimum_tested_budget": 3,
+    "worst_scenario_pass_fraction_2": 0.6917,
+    "worst_scenario_pass_fraction_3": 0.9841,
+    "status": "回顾性情景支持",
+    "scope": "开发数据；不是前瞻停测规则"
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose_nM": 5,
+    "threshold_pp": 5,
+    "minimum_tested_budget": null,
+    "worst_scenario_pass_fraction_2": 0.0133,
+    "worst_scenario_pass_fraction_3": 0.0714,
+    "status": "现有证据暂不支持2或3档",
+    "scope": "开发数据；不是前瞻停测规则"
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose_nM": 5,
+    "threshold_pp": 10,
+    "minimum_tested_budget": null,
+    "worst_scenario_pass_fraction_2": 0.3485,
+    "worst_scenario_pass_fraction_3": 0.4844,
+    "status": "现有证据暂不支持2或3档",
+    "scope": "开发数据；不是前瞻停测规则"
+  },
+  {
+    "adc": "Dato-DXd",
+    "dose_nM": 5,
+    "threshold_pp": 15,
+    "minimum_tested_budget": null,
+    "worst_scenario_pass_fraction_2": 0.793,
+    "worst_scenario_pass_fraction_3": 0.8202,
+    "status": "现有证据暂不支持2或3档",
+    "scope": "开发数据；不是前瞻停测规则"
+  }
+]

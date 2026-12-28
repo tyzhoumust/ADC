@@ -1,0 +1,226 @@
+{
+  "2": [
+    {
+      "cell": "A1",
+      "value": "Figure 1b"
+    },
+    {
+      "cell": "B3",
+      "value": "SK-CO-1 [cell count]"
+    },
+    {
+      "cell": "D3",
+      "value": "MDA-MB-231 [cell count]"
+    },
+    {
+      "cell": "A4",
+      "value": "untreated"
+    },
+    {
+      "cell": "B4",
+      "value": "3691"
+    },
+    {
+      "cell": "C4",
+      "value": "3765"
+    },
+    {
+      "cell": "D4",
+      "value": "1546"
+    },
+    {
+      "cell": "E4",
+      "value": "1535"
+    },
+    {
+      "cell": "A5",
+      "value": "Precemtabart tocentecan (M9140)"
+    },
+    {
+      "cell": "B5",
+      "value": "96"
+    },
+    {
+      "cell": "C5",
+      "value": "104"
+    },
+    {
+      "cell": "D5",
+      "value": "400"
+    },
+    {
+      "cell": "E5",
+      "value": "493"
+    },
+    {
+      "cell": "A6",
+      "value": "tusa.rav.a"
+    },
+    {
+      "cell": "B6",
+      "value": "353"
+    },
+    {
+      "cell": "C6",
+      "value": "403"
+    },
+    {
+      "cell": "D6",
+      "value": "1376"
+    },
+    {
+      "cell": "E6",
+      "value": "992"
+    }
+  ],
+  "7": [
+    {
+      "cell": "A1",
+      "value": "Extended Data Figure 1"
+    },
+    {
+      "cell": "B3",
+      "value": "1000 MDA-MB-231 + 750 SK-CO1"
+    },
+    {
+      "cell": "H3",
+      "value": "1000 MDA-MB-231 only"
+    },
+    {
+      "cell": "B4",
+      "value": "SK-CO-1 [cell count]"
+    },
+    {
+      "cell": "D4",
+      "value": "MDA-MB-231 [cell count]"
+    },
+    {
+      "cell": "H4",
+      "value": "SK-CO-1 [cell count]"
+    },
+    {
+      "cell": "J4",
+      "value": "MDA-MB-231 [cell count]"
+    },
+    {
+      "cell": "A5",
+      "value": "untreated"
+    },
+    {
+      "cell": "B5",
+      "value": "780"
+    },
+    {
+      "cell": "C5",
+      "value": "984"
+    },
+    {
+      "cell": "D5",
+      "value": "3567"
+    },
+    {
+      "cell": "E5",
+      "value": "3862"
+    },
+    {
+      "cell": "G5",
+      "value": "untreated"
+    },
+    {
+      "cell": "H5",
+      "value": "0"
+    },
+    {
+      "cell": "I5",
+      "value": "3"
+    },
+    {
+      "cell": "J5",
+      "value": "3519"
+    },
+    {
+      "cell": "K5",
+      "value": "3771"
+    },
+    {
+      "cell": "A6",
+      "value": "Precemtabart tocentecan (M9140)"
+    },
+    {
+      "cell": "B6",
+      "value": "119"
+    },
+    {
+      "cell": "C6",
+      "value": "152"
+    },
+    {
+      "cell": "D6",
+      "value": "1926"
+    },
+    {
+      "cell": "E6",
+      "value": "1976"
+    },
+    {
+      "cell": "G6",
+      "value": "Precemtabart tocentecan (M9140)"
+    },
+    {
+      "cell": "H6",
+      "value": "4"
+    },
+    {
+      "cell": "I6",
+      "value": "1"
+    },
+    {
+      "cell": "J6",
+      "value": "3936"
+    },
+    {
+      "cell": "K6",
+      "value": "4151"
+    },
+    {
+      "cell": "A7",
+      "value": "tusa.rav.a"
+    },
+    {
+      "cell": "B7",
+      "value": "398"
+    },
+    {
+      "cell": "C7",
+      "value": "274"
+    },
+    {
+      "cell": "D7",
+      "value": "2936"
+    },
+    {
+      "cell": "E7",
+      "value": "3037"
+    },
+    {
+      "cell": "G7",
+      "value": "tusa.rav.a"
+    },
+    {
+      "cell": "H7",
+      "value": "2"
+    },
+    {
+      "cell": "I7",
+      "value": "6"
+    },
+    {
+      "cell": "J7",
+      "value": "4183"
+    },
+    {
+      "cell": "K7",
+      "value": "4054"
+    }
+  ]
+}

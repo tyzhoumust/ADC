@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "demo_rows": 48,
+  "checks": [
+    "JavaScript initial render with DOM stub",
+    "blank numeric fields rejected",
+    "re-extracted value synchronized",
+    "cross-study transfer not mislabeled",
+    "incomplete target plan refused",
+    "CSV import",
+    "report artifact links exist"
+  ],
+  "visual_browser_check": "not performed by this script"
+}

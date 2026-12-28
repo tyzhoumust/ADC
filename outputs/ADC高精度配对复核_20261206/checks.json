@@ -1,0 +1,13 @@
+{
+  "nominal_max_difference": 5.225153643095837e-12,
+  "rows": 2420,
+  "points": 14520,
+  "unique_fits": 1520,
+  "retune_each_draw": true,
+  "common_noise_across_models": true,
+  "analytic_future_noise": true,
+  "paired_MSE_identity_maxdiff": 1.6697754290362354e-13,
+  "reference_self_difference_zero": true,
+  "draws": 20000,
+  "scenario_count": 1
+}

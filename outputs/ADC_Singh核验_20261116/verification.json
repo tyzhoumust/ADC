@@ -1,0 +1,16 @@
+{
+  "status": "provisional_extraction_only",
+  "new_conditions": 12,
+  "nonzero_conditions": 10,
+  "p0_controls": 2,
+  "strict_eligible_conditions": 0,
+  "model_validation_run": false,
+  "reason": [
+    "exact sampling times unconfirmed",
+    "low-resolution manual picks not independently re-digitized",
+    "several treatment signals near BLQ",
+    "recipient low HER2, not strict antigen negative"
+  ],
+  "source_sha256": "f0708fe91da99054d9be6c4b8954c94a117e59f2e343d567b1db789a51012198",
+  "supplement5_sha256": "565e48f1dc56bfecdbc14ddaf09f3442e73f68e8d044920b22dd980809c18065"
+}

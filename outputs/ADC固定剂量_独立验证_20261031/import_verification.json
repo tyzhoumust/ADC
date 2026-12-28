@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "imported_rows": 45,
+  "groups": 9,
+  "independent_studies": 1,
+  "signed_and_over_100_responses_preserved": true,
+  "p100_excluded": true,
+  "initial_negative_density_matched_rows": 15,
+  "check_scope": "CSV import and JavaScript execution with DOM stub; not browser visual QA"
+}

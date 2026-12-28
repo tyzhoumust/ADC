@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-04",
+  "source_sha256": "832ee1858629f175f91c0d53482e1b40836fb522390c0cce4cc9b810b0c002a8",
+  "pairing": [
+    "adc",
+    "order",
+    "scenario",
+    "metric",
+    "target"
+  ],
+  "primary": "sustained_budget; random20; future_mean_RMSE; full_interpolation",
+  "sensitivity": "first_budget; all thresholds/metrics/scenarios retained",
+  "net_saved": "interpolation own attainment budget minus candidate attainment budget, only when both attain",
+  "unreached": "four states retained; no budget19/18 imputation",
+  "interpretation": "retrospective development comparison; not new training, independent validation or deployable stopping; no significance claim across correlated orders",
+  "MC": "uses prior point estimates; does not claim threshold decisions resolved at Monte Carlo precision; previous asymmetric MC guard not used for net savings"
+}

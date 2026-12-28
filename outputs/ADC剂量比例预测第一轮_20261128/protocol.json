@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-28",
+  "inputs": 40,
+  "adc_fit": "separate",
+  "x": "log10 dose, initial p fraction",
+  "target": "digitized deltaK pp, NOT true latent mean",
+  "outer": [
+    "interior dose held out",
+    "interior ratio held out",
+    "dose row AND ratio column removed; intersection scored"
+  ],
+  "models": [
+    "dose_only",
+    "bilinear",
+    "quadratic_ridge"
+  ],
+  "ridge_alpha": [
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1,
+    10
+  ],
+  "tuning": "inner grouped CV on training only; dose groups for dose task, ratio groups for ratio, both axis groups for joint; inner boundary groups may require extrapolation, outer targets always interior",
+  "independence": "development reuse, not external validation",
+  "weighting": "unweighted; no independent-repeat SEM available",
+  "p0": "not added as training rows",
+  "sha256": "d8d416154eb79c1b22dc3122a4d6c307f09dbf9effa8bff89297886764d774f8"
+}

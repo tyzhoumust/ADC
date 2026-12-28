@@ -1,0 +1,7 @@
+{
+  "analytic_mc_checks_passed": 384,
+  "same_test_points": true,
+  "disjoint_train_test": true,
+  "shared_baseline": true,
+  "test_response_used_for_fit": false
+}

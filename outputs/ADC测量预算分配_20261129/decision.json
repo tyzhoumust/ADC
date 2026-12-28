@@ -1,0 +1,6 @@
+{
+  "universal_control_first_supported": false,
+  "gate_comparisons": 80,
+  "wins": 6,
+  "next": "candidate only; do not install a universal rule; retain ADC-specific evidence and improve coculture response prediction"
+}

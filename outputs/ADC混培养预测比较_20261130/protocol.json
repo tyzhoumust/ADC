@@ -1,0 +1,116 @@
+{
+  "date": "2026-11-30",
+  "controls": "all four measured p0 fixed, counted in every budget",
+  "budgets": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "mixed_order": "unchanged control_first schedule from Nov29",
+  "test": [
+    8,
+    9,
+    10,
+    14,
+    15,
+    16
+  ],
+  "models": [
+    "triangular",
+    "ridge_LOO",
+    "weighted_ridge_LOO"
+  ],
+  "alpha": [
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1,
+    10
+  ],
+  "tuning": "training-only leave-one-condition-out, unweighted validation MSE; refit preprocessing per inner fold; redo selection each noise draw",
+  "draws": 2000,
+  "seed": 20261130,
+  "SEM": "weighted model uses acquired mixed SEM only; test SEM used only for retrospective noise evaluation",
+  "limitations": "development reuse; only one fixed acquisition sequence; LOO boundary extrapolation possible; SEM treated known; propagation intervals exclude unknown model discrepancy; future observation is independent n=3 mean, not single well",
+  "scenarios": [
+    {
+      "name": "rho-0.15_digit0.0",
+      "rho": -0.15,
+      "digit": 0.0,
+      "eta": 0.0,
+      "scale": 1.0
+    },
+    {
+      "name": "rho-0.15_digit2.0",
+      "rho": -0.15,
+      "digit": 2.0,
+      "eta": 0.0,
+      "scale": 1.0
+    },
+    {
+      "name": "rho0.0_digit0.0",
+      "rho": 0.0,
+      "digit": 0.0,
+      "eta": 0.0,
+      "scale": 1.0
+    },
+    {
+      "name": "rho0.0_digit2.0",
+      "rho": 0.0,
+      "digit": 2.0,
+      "eta": 0.0,
+      "scale": 1.0
+    },
+    {
+      "name": "rho0.5_digit0.0",
+      "rho": 0.5,
+      "digit": 0.0,
+      "eta": 0.0,
+      "scale": 1.0
+    },
+    {
+      "name": "rho0.5_digit2.0",
+      "rho": 0.5,
+      "digit": 2.0,
+      "eta": 0.0,
+      "scale": 1.0
+    },
+    {
+      "name": "crossdose_rho0.0",
+      "rho": 0.0,
+      "digit": 2.0,
+      "eta": 0.5,
+      "scale": 1.0
+    },
+    {
+      "name": "crossdose_rho0.5",
+      "rho": 0.5,
+      "digit": 2.0,
+      "eta": 0.5,
+      "scale": 1.0
+    },
+    {
+      "name": "SEM_scale0.75",
+      "rho": 0.0,
+      "digit": 2.0,
+      "eta": 0.0,
+      "scale": 0.75
+    },
+    {
+      "name": "SEM_scale1.25",
+      "rho": 0.0,
+      "digit": 2.0,
+      "eta": 0.0,
+      "scale": 1.25
+    }
+  ]
+}

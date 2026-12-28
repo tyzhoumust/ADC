@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "old_screen_records": 150,
+  "relabelled_plus_supplemental_records": 153,
+  "all_150_full_text_reread": false,
+  "tool_input_rows": 45,
+  "study_count_Khera": 1,
+  "new_status_counts": {
+    "优先补提取：单剂量多比例": 1,
+    "待按固定剂量新标准复核": 57,
+    "保留方法/背景；当前没有可纳入的独立实测条件": 88,
+    "已纳入：固定剂量独立来源验证": 1,
+    "现有证据不足：非零比例仅2档且基线读出不配": 1,
+    "优先待补全文：不能沿用缺二维矩阵排除": 1,
+    "现有证据不足：仅1档非零比例": 1,
+    "开发来源，不能再算独立验证": 1,
+    "现有证据不足：仅2档非零比例": 1,
+    "取得作者源表；不满足两档预测验证": 1
+  },
+  "missing_local_links": []
+}
